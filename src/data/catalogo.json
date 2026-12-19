@@ -1420,15 +1420,28 @@
       "tags": [],
       "category": "cine-series",
       "categoryName": "Cine y TV",
-      "colors": null,
-      "defaultColor": null,
-      "modelo": "/catalogo/cine-series/cazafantasmas-poster/modelo.webp",
-      "modelo400": "/catalogo/cine-series/cazafantasmas-poster/modelo-400.webp",
-      "modelo600": "/catalogo/cine-series/cazafantasmas-poster/modelo-600.webp",
-      "remera": "/catalogo/cine-series/cazafantasmas-poster/remera.webp",
-      "remera400": "/catalogo/cine-series/cazafantasmas-poster/remera-400.webp",
-      "remera600": "/catalogo/cine-series/cazafantasmas-poster/remera-600.webp",
-      "ogImage": "/catalogo/cine-series/cazafantasmas-poster/remera-og.jpg",
+      "colors": {
+        "blanco": {
+          "name": "Blanco",
+          "hex": "#f5f5f5",
+          "modelo": "/catalogo/cine-series/cazafantasmas-poster/blanco/modelo.webp",
+          "modelo400": "/catalogo/cine-series/cazafantasmas-poster/blanco/modelo-400.webp",
+          "modelo600": "/catalogo/cine-series/cazafantasmas-poster/blanco/modelo-600.webp",
+          "remera": "/catalogo/cine-series/cazafantasmas-poster/blanco/remera.webp",
+          "remera400": "/catalogo/cine-series/cazafantasmas-poster/blanco/remera-400.webp",
+          "remera600": "/catalogo/cine-series/cazafantasmas-poster/blanco/remera-600.webp",
+          "ogImage": "/catalogo/cine-series/cazafantasmas-poster/blanco/remera-og.jpg",
+          "extras": []
+        }
+      },
+      "defaultColor": "blanco",
+      "modelo": "/catalogo/cine-series/cazafantasmas-poster/blanco/modelo.webp",
+      "modelo400": "/catalogo/cine-series/cazafantasmas-poster/blanco/modelo-400.webp",
+      "modelo600": "/catalogo/cine-series/cazafantasmas-poster/blanco/modelo-600.webp",
+      "remera": "/catalogo/cine-series/cazafantasmas-poster/blanco/remera.webp",
+      "remera400": "/catalogo/cine-series/cazafantasmas-poster/blanco/remera-400.webp",
+      "remera600": "/catalogo/cine-series/cazafantasmas-poster/blanco/remera-600.webp",
+      "ogImage": "/catalogo/cine-series/cazafantasmas-poster/blanco/remera-og.jpg",
       "extras": []
     },
     {
