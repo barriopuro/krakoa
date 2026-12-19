@@ -1432,6 +1432,18 @@
           "remera600": "/catalogo/cine-series/cazafantasmas-poster/blanco/remera-600.webp",
           "ogImage": "/catalogo/cine-series/cazafantasmas-poster/blanco/remera-og.jpg",
           "extras": []
+        },
+        "negro": {
+          "name": "Negro",
+          "hex": "#0a0a0a",
+          "modelo": "/catalogo/cine-series/cazafantasmas-poster/negro/modelo.webp",
+          "modelo400": "/catalogo/cine-series/cazafantasmas-poster/negro/modelo-400.webp",
+          "modelo600": "/catalogo/cine-series/cazafantasmas-poster/negro/modelo-600.webp",
+          "remera": "/catalogo/cine-series/cazafantasmas-poster/negro/remera.webp",
+          "remera400": "/catalogo/cine-series/cazafantasmas-poster/negro/remera-400.webp",
+          "remera600": "/catalogo/cine-series/cazafantasmas-poster/negro/remera-600.webp",
+          "ogImage": "/catalogo/cine-series/cazafantasmas-poster/negro/remera-og.jpg",
+          "extras": []
         }
       },
       "defaultColor": "blanco",
