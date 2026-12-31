@@ -91,7 +91,13 @@
     {
       "id": "ayrton-senna",
       "name": "Ayrton Senna",
-      "tags": [],
+      "tags": [
+        "f1",
+        "formula 1",
+        "automovilismo",
+        "carreras",
+        "brasil"
+      ],
       "category": "deportes",
       "categoryName": "Deportes",
       "colors": null,
@@ -210,7 +216,12 @@
     {
       "id": "dennis-rodman",
       "name": "Dennis Rodman",
-      "tags": [],
+      "tags": [
+        "basquet",
+        "basket",
+        "nba",
+        "chicago bulls"
+      ],
       "category": "deportes",
       "categoryName": "Deportes",
       "colors": {
@@ -342,7 +353,12 @@
     {
       "id": "el-flaco-traverso",
       "name": "El Flaco Traverso",
-      "tags": [],
+      "tags": [
+        "automovilismo",
+        "carreras",
+        "tc",
+        "turismo carretera"
+      ],
       "category": "deportes",
       "categoryName": "Deportes",
       "colors": null,
@@ -461,7 +477,13 @@
     {
       "id": "franco-colapinto",
       "name": "Franco Colapinto",
-      "tags": [],
+      "tags": [
+        "f1",
+        "formula 1",
+        "automovilismo",
+        "carreras",
+        "argentina"
+      ],
       "category": "deportes",
       "categoryName": "Deportes",
       "colors": null,
@@ -595,7 +617,9 @@
       "name": "Kobe Bryant",
       "tags": [
         "basquet",
-        "basket"
+        "basket",
+        "nba",
+        "lakers"
       ],
       "category": "deportes",
       "categoryName": "Deportes",
@@ -717,7 +741,9 @@
       "name": "Kobe Bryant Black Mamba",
       "tags": [
         "basquet",
-        "basket"
+        "basket",
+        "nba",
+        "lakers"
       ],
       "category": "deportes",
       "categoryName": "Deportes",
@@ -839,7 +865,10 @@
       "name": "Manu Ginobili",
       "tags": [
         "basquet",
-        "basket"
+        "basket",
+        "nba",
+        "spurs",
+        "argentina"
       ],
       "category": "deportes",
       "categoryName": "Deportes",
@@ -960,7 +989,10 @@
       "id": "maradona",
       "name": "Maradona",
       "tags": [
-        "futbol"
+        "futbol",
+        "diego",
+        "el diez",
+        "argentina"
       ],
       "category": "deportes",
       "categoryName": "Deportes",
@@ -1081,7 +1113,10 @@
       "id": "maradona-pelusa",
       "name": "Maradona Pelusa",
       "tags": [
-        "futbol"
+        "futbol",
+        "diego",
+        "el diez",
+        "argentina"
       ],
       "category": "deportes",
       "categoryName": "Deportes",
@@ -1182,22 +1217,42 @@
       "extras": []
     },
     {
-      "id": "messi",
-      "name": "Messi",
+      "id": "max-verstappen",
+      "name": "Max Verstappen",
       "tags": [
-        "futbol"
+        "max",
+        "verstappen",
+        "f1",
+        "formula 1",
+        "red bull",
+        "racing",
+        "automovilismo",
+        "carreras"
       ],
       "category": "deportes",
       "categoryName": "Deportes",
-      "colors": null,
-      "defaultColor": null,
-      "modelo": "/catalogo/deportes/messi/modelo.webp",
-      "modelo400": "/catalogo/deportes/messi/modelo-400.webp",
-      "modelo600": "/catalogo/deportes/messi/modelo-600.webp",
-      "remera": "/catalogo/deportes/messi/remera.webp",
-      "remera400": "/catalogo/deportes/messi/remera-400.webp",
-      "remera600": "/catalogo/deportes/messi/remera-600.webp",
-      "ogImage": "/catalogo/deportes/messi/remera-og.jpg",
+      "colors": {
+        "blanco": {
+          "name": "Blanco",
+          "hex": "#f5f5f5",
+          "modelo": "/catalogo/deportes/max-verstappen/blanco/modelo.webp",
+          "modelo400": "/catalogo/deportes/max-verstappen/blanco/modelo-400.webp",
+          "modelo600": "/catalogo/deportes/max-verstappen/blanco/modelo-600.webp",
+          "remera": "/catalogo/deportes/max-verstappen/blanco/remera.webp",
+          "remera400": "/catalogo/deportes/max-verstappen/blanco/remera-400.webp",
+          "remera600": "/catalogo/deportes/max-verstappen/blanco/remera-600.webp",
+          "ogImage": "/catalogo/deportes/max-verstappen/blanco/remera-og.jpg",
+          "extras": []
+        }
+      },
+      "defaultColor": "blanco",
+      "modelo": "/catalogo/deportes/max-verstappen/blanco/modelo.webp",
+      "modelo400": "/catalogo/deportes/max-verstappen/blanco/modelo-400.webp",
+      "modelo600": "/catalogo/deportes/max-verstappen/blanco/modelo-600.webp",
+      "remera": "/catalogo/deportes/max-verstappen/blanco/remera.webp",
+      "remera400": "/catalogo/deportes/max-verstappen/blanco/remera-400.webp",
+      "remera600": "/catalogo/deportes/max-verstappen/blanco/remera-600.webp",
+      "ogImage": "/catalogo/deportes/max-verstappen/blanco/remera-og.jpg",
       "extras": []
     },
     {
@@ -1286,22 +1341,26 @@
       "extras": []
     },
     {
-      "id": "messi-10",
-      "name": "Messi 10",
+      "id": "messi",
+      "name": "Messi",
       "tags": [
-        "futbol"
+        "futbol",
+        "lionel",
+        "leo",
+        "argentina",
+        "seleccion"
       ],
       "category": "deportes",
       "categoryName": "Deportes",
       "colors": null,
       "defaultColor": null,
-      "modelo": "/catalogo/deportes/messi-10/modelo.webp",
-      "modelo400": "/catalogo/deportes/messi-10/modelo-400.webp",
-      "modelo600": "/catalogo/deportes/messi-10/modelo-600.webp",
-      "remera": "/catalogo/deportes/messi-10/remera.webp",
-      "remera400": "/catalogo/deportes/messi-10/remera-400.webp",
-      "remera600": "/catalogo/deportes/messi-10/remera-600.webp",
-      "ogImage": "/catalogo/deportes/messi-10/remera-og.jpg",
+      "modelo": "/catalogo/deportes/messi/modelo.webp",
+      "modelo400": "/catalogo/deportes/messi/modelo-400.webp",
+      "modelo600": "/catalogo/deportes/messi/modelo-600.webp",
+      "remera": "/catalogo/deportes/messi/remera.webp",
+      "remera400": "/catalogo/deportes/messi/remera-400.webp",
+      "remera600": "/catalogo/deportes/messi/remera-600.webp",
+      "ogImage": "/catalogo/deportes/messi/remera-og.jpg",
       "extras": []
     },
     {
@@ -1390,20 +1449,26 @@
       "extras": []
     },
     {
-      "id": "muhammad-ali",
-      "name": "Muhammad Ali",
-      "tags": [],
+      "id": "messi-10",
+      "name": "Messi 10",
+      "tags": [
+        "futbol",
+        "lionel",
+        "leo",
+        "argentina",
+        "seleccion"
+      ],
       "category": "deportes",
       "categoryName": "Deportes",
       "colors": null,
       "defaultColor": null,
-      "modelo": "/catalogo/deportes/muhammad-ali/modelo.webp",
-      "modelo400": "/catalogo/deportes/muhammad-ali/modelo-400.webp",
-      "modelo600": "/catalogo/deportes/muhammad-ali/modelo-600.webp",
-      "remera": "/catalogo/deportes/muhammad-ali/remera.webp",
-      "remera400": "/catalogo/deportes/muhammad-ali/remera-400.webp",
-      "remera600": "/catalogo/deportes/muhammad-ali/remera-600.webp",
-      "ogImage": "/catalogo/deportes/muhammad-ali/remera-og.jpg",
+      "modelo": "/catalogo/deportes/messi-10/modelo.webp",
+      "modelo400": "/catalogo/deportes/messi-10/modelo-400.webp",
+      "modelo600": "/catalogo/deportes/messi-10/modelo-600.webp",
+      "remera": "/catalogo/deportes/messi-10/remera.webp",
+      "remera400": "/catalogo/deportes/messi-10/remera-400.webp",
+      "remera600": "/catalogo/deportes/messi-10/remera-600.webp",
+      "ogImage": "/catalogo/deportes/messi-10/remera-og.jpg",
       "extras": []
     },
     {
@@ -1517,20 +1582,23 @@
       "extras": []
     },
     {
-      "id": "nicolino-locche",
-      "name": "Nicolino Locche",
-      "tags": [],
+      "id": "muhammad-ali",
+      "name": "Muhammad Ali",
+      "tags": [
+        "boxeo",
+        "box"
+      ],
       "category": "deportes",
       "categoryName": "Deportes",
       "colors": null,
       "defaultColor": null,
-      "modelo": "/catalogo/deportes/nicolino-locche/modelo.webp",
-      "modelo400": "/catalogo/deportes/nicolino-locche/modelo-400.webp",
-      "modelo600": "/catalogo/deportes/nicolino-locche/modelo-600.webp",
-      "remera": "/catalogo/deportes/nicolino-locche/remera.webp",
-      "remera400": "/catalogo/deportes/nicolino-locche/remera-400.webp",
-      "remera600": "/catalogo/deportes/nicolino-locche/remera-600.webp",
-      "ogImage": "/catalogo/deportes/nicolino-locche/remera-og.jpg",
+      "modelo": "/catalogo/deportes/muhammad-ali/modelo.webp",
+      "modelo400": "/catalogo/deportes/muhammad-ali/modelo-400.webp",
+      "modelo600": "/catalogo/deportes/muhammad-ali/modelo-600.webp",
+      "remera": "/catalogo/deportes/muhammad-ali/remera.webp",
+      "remera400": "/catalogo/deportes/muhammad-ali/remera-400.webp",
+      "remera600": "/catalogo/deportes/muhammad-ali/remera-600.webp",
+      "ogImage": "/catalogo/deportes/muhammad-ali/remera-og.jpg",
       "extras": []
     },
     {
@@ -1619,20 +1687,24 @@
       "extras": []
     },
     {
-      "id": "tony-hawk",
-      "name": "Tony Hawk",
-      "tags": [],
+      "id": "nicolino-locche",
+      "name": "Nicolino Locche",
+      "tags": [
+        "boxeo",
+        "box",
+        "argentina"
+      ],
       "category": "deportes",
       "categoryName": "Deportes",
       "colors": null,
       "defaultColor": null,
-      "modelo": "/catalogo/deportes/tony-hawk/modelo.webp",
-      "modelo400": "/catalogo/deportes/tony-hawk/modelo-400.webp",
-      "modelo600": "/catalogo/deportes/tony-hawk/modelo-600.webp",
-      "remera": "/catalogo/deportes/tony-hawk/remera.webp",
-      "remera400": "/catalogo/deportes/tony-hawk/remera-400.webp",
-      "remera600": "/catalogo/deportes/tony-hawk/remera-600.webp",
-      "ogImage": "/catalogo/deportes/tony-hawk/remera-og.jpg",
+      "modelo": "/catalogo/deportes/nicolino-locche/modelo.webp",
+      "modelo400": "/catalogo/deportes/nicolino-locche/modelo-400.webp",
+      "modelo600": "/catalogo/deportes/nicolino-locche/modelo-600.webp",
+      "remera": "/catalogo/deportes/nicolino-locche/remera.webp",
+      "remera400": "/catalogo/deportes/nicolino-locche/remera-400.webp",
+      "remera600": "/catalogo/deportes/nicolino-locche/remera-600.webp",
+      "ogImage": "/catalogo/deportes/nicolino-locche/remera-og.jpg",
       "extras": []
     },
     {
@@ -1718,6 +1790,26 @@
       "remera400": "/catalogo/comics/the-joker/remera-400.webp",
       "remera600": "/catalogo/comics/the-joker/remera-600.webp",
       "ogImage": "/catalogo/comics/the-joker/remera-og.jpg",
+      "extras": []
+    },
+    {
+      "id": "tony-hawk",
+      "name": "Tony Hawk",
+      "tags": [
+        "skate",
+        "skateboard"
+      ],
+      "category": "deportes",
+      "categoryName": "Deportes",
+      "colors": null,
+      "defaultColor": null,
+      "modelo": "/catalogo/deportes/tony-hawk/modelo.webp",
+      "modelo400": "/catalogo/deportes/tony-hawk/modelo-400.webp",
+      "modelo600": "/catalogo/deportes/tony-hawk/modelo-600.webp",
+      "remera": "/catalogo/deportes/tony-hawk/remera.webp",
+      "remera400": "/catalogo/deportes/tony-hawk/remera-400.webp",
+      "remera600": "/catalogo/deportes/tony-hawk/remera-600.webp",
+      "ogImage": "/catalogo/deportes/tony-hawk/remera-og.jpg",
       "extras": []
     },
     {
@@ -2665,20 +2757,33 @@
       "extras": []
     },
     {
-      "id": "naruto-rock-lee",
-      "name": "Naruto Rock Lee",
+      "id": "naruto-rasengan",
+      "name": "Naruto Rasengan",
       "tags": [],
       "category": "anime",
       "categoryName": "Anime",
-      "colors": null,
-      "defaultColor": null,
-      "modelo": "/catalogo/anime/naruto-rock-lee/modelo.webp",
-      "modelo400": "/catalogo/anime/naruto-rock-lee/modelo-400.webp",
-      "modelo600": "/catalogo/anime/naruto-rock-lee/modelo-600.webp",
-      "remera": "/catalogo/anime/naruto-rock-lee/remera.webp",
-      "remera400": "/catalogo/anime/naruto-rock-lee/remera-400.webp",
-      "remera600": "/catalogo/anime/naruto-rock-lee/remera-600.webp",
-      "ogImage": "/catalogo/anime/naruto-rock-lee/remera-og.jpg",
+      "colors": {
+        "blanco": {
+          "name": "Blanco",
+          "hex": "#f5f5f5",
+          "modelo": "/catalogo/anime/naruto-rasengan/blanco/modelo.webp",
+          "modelo400": "/catalogo/anime/naruto-rasengan/blanco/modelo-400.webp",
+          "modelo600": "/catalogo/anime/naruto-rasengan/blanco/modelo-600.webp",
+          "remera": "/catalogo/anime/naruto-rasengan/blanco/remera.webp",
+          "remera400": "/catalogo/anime/naruto-rasengan/blanco/remera-400.webp",
+          "remera600": "/catalogo/anime/naruto-rasengan/blanco/remera-600.webp",
+          "ogImage": "/catalogo/anime/naruto-rasengan/blanco/remera-og.jpg",
+          "extras": []
+        }
+      },
+      "defaultColor": "blanco",
+      "modelo": "/catalogo/anime/naruto-rasengan/blanco/modelo.webp",
+      "modelo400": "/catalogo/anime/naruto-rasengan/blanco/modelo-400.webp",
+      "modelo600": "/catalogo/anime/naruto-rasengan/blanco/modelo-600.webp",
+      "remera": "/catalogo/anime/naruto-rasengan/blanco/remera.webp",
+      "remera400": "/catalogo/anime/naruto-rasengan/blanco/remera-400.webp",
+      "remera600": "/catalogo/anime/naruto-rasengan/blanco/remera-600.webp",
+      "ogImage": "/catalogo/anime/naruto-rasengan/blanco/remera-og.jpg",
       "extras": []
     },
     {
@@ -2733,20 +2838,20 @@
       "extras": []
     },
     {
-      "id": "naruto-rock-lee-drunken-taijutsu",
-      "name": "Naruto Rock Lee Drunken Taijutsu",
+      "id": "naruto-rock-lee",
+      "name": "Naruto Rock Lee",
       "tags": [],
       "category": "anime",
       "categoryName": "Anime",
       "colors": null,
       "defaultColor": null,
-      "modelo": "/catalogo/anime/naruto-rock-lee-drunken-taijutsu/modelo.webp",
-      "modelo400": "/catalogo/anime/naruto-rock-lee-drunken-taijutsu/modelo-400.webp",
-      "modelo600": "/catalogo/anime/naruto-rock-lee-drunken-taijutsu/modelo-600.webp",
-      "remera": "/catalogo/anime/naruto-rock-lee-drunken-taijutsu/remera.webp",
-      "remera400": "/catalogo/anime/naruto-rock-lee-drunken-taijutsu/remera-400.webp",
-      "remera600": "/catalogo/anime/naruto-rock-lee-drunken-taijutsu/remera-600.webp",
-      "ogImage": "/catalogo/anime/naruto-rock-lee-drunken-taijutsu/remera-og.jpg",
+      "modelo": "/catalogo/anime/naruto-rock-lee/modelo.webp",
+      "modelo400": "/catalogo/anime/naruto-rock-lee/modelo-400.webp",
+      "modelo600": "/catalogo/anime/naruto-rock-lee/modelo-600.webp",
+      "remera": "/catalogo/anime/naruto-rock-lee/remera.webp",
+      "remera400": "/catalogo/anime/naruto-rock-lee/remera-400.webp",
+      "remera600": "/catalogo/anime/naruto-rock-lee/remera-600.webp",
+      "ogImage": "/catalogo/anime/naruto-rock-lee/remera-og.jpg",
       "extras": []
     },
     {
@@ -2801,20 +2906,20 @@
       "extras": []
     },
     {
-      "id": "naruto-uchiha-clan",
-      "name": "Naruto Uchiha Clan",
+      "id": "naruto-rock-lee-drunken-taijutsu",
+      "name": "Naruto Rock Lee Drunken Taijutsu",
       "tags": [],
       "category": "anime",
       "categoryName": "Anime",
       "colors": null,
       "defaultColor": null,
-      "modelo": "/catalogo/anime/naruto-uchiha-clan/modelo.webp",
-      "modelo400": "/catalogo/anime/naruto-uchiha-clan/modelo-400.webp",
-      "modelo600": "/catalogo/anime/naruto-uchiha-clan/modelo-600.webp",
-      "remera": "/catalogo/anime/naruto-uchiha-clan/remera.webp",
-      "remera400": "/catalogo/anime/naruto-uchiha-clan/remera-400.webp",
-      "remera600": "/catalogo/anime/naruto-uchiha-clan/remera-600.webp",
-      "ogImage": "/catalogo/anime/naruto-uchiha-clan/remera-og.jpg",
+      "modelo": "/catalogo/anime/naruto-rock-lee-drunken-taijutsu/modelo.webp",
+      "modelo400": "/catalogo/anime/naruto-rock-lee-drunken-taijutsu/modelo-400.webp",
+      "modelo600": "/catalogo/anime/naruto-rock-lee-drunken-taijutsu/modelo-600.webp",
+      "remera": "/catalogo/anime/naruto-rock-lee-drunken-taijutsu/remera.webp",
+      "remera400": "/catalogo/anime/naruto-rock-lee-drunken-taijutsu/remera-400.webp",
+      "remera600": "/catalogo/anime/naruto-rock-lee-drunken-taijutsu/remera-600.webp",
+      "ogImage": "/catalogo/anime/naruto-rock-lee-drunken-taijutsu/remera-og.jpg",
       "extras": []
     },
     {
@@ -2869,20 +2974,20 @@
       "extras": []
     },
     {
-      "id": "one-piece",
-      "name": "One Piece",
+      "id": "naruto-uchiha-clan",
+      "name": "Naruto Uchiha Clan",
       "tags": [],
       "category": "anime",
       "categoryName": "Anime",
       "colors": null,
       "defaultColor": null,
-      "modelo": "/catalogo/anime/one-piece/modelo.webp",
-      "modelo400": "/catalogo/anime/one-piece/modelo-400.webp",
-      "modelo600": "/catalogo/anime/one-piece/modelo-600.webp",
-      "remera": "/catalogo/anime/one-piece/remera.webp",
-      "remera400": "/catalogo/anime/one-piece/remera-400.webp",
-      "remera600": "/catalogo/anime/one-piece/remera-600.webp",
-      "ogImage": "/catalogo/anime/one-piece/remera-og.jpg",
+      "modelo": "/catalogo/anime/naruto-uchiha-clan/modelo.webp",
+      "modelo400": "/catalogo/anime/naruto-uchiha-clan/modelo-400.webp",
+      "modelo600": "/catalogo/anime/naruto-uchiha-clan/modelo-600.webp",
+      "remera": "/catalogo/anime/naruto-uchiha-clan/remera.webp",
+      "remera400": "/catalogo/anime/naruto-uchiha-clan/remera-400.webp",
+      "remera600": "/catalogo/anime/naruto-uchiha-clan/remera-600.webp",
+      "ogImage": "/catalogo/anime/naruto-uchiha-clan/remera-og.jpg",
       "extras": []
     },
     {
@@ -2937,20 +3042,20 @@
       "extras": []
     },
     {
-      "id": "one-piece-luffy",
-      "name": "One Piece Luffy",
+      "id": "one-piece",
+      "name": "One Piece",
       "tags": [],
       "category": "anime",
       "categoryName": "Anime",
       "colors": null,
       "defaultColor": null,
-      "modelo": "/catalogo/anime/one-piece-luffy/modelo.webp",
-      "modelo400": "/catalogo/anime/one-piece-luffy/modelo-400.webp",
-      "modelo600": "/catalogo/anime/one-piece-luffy/modelo-600.webp",
-      "remera": "/catalogo/anime/one-piece-luffy/remera.webp",
-      "remera400": "/catalogo/anime/one-piece-luffy/remera-400.webp",
-      "remera600": "/catalogo/anime/one-piece-luffy/remera-600.webp",
-      "ogImage": "/catalogo/anime/one-piece-luffy/remera-og.jpg",
+      "modelo": "/catalogo/anime/one-piece/modelo.webp",
+      "modelo400": "/catalogo/anime/one-piece/modelo-400.webp",
+      "modelo600": "/catalogo/anime/one-piece/modelo-600.webp",
+      "remera": "/catalogo/anime/one-piece/remera.webp",
+      "remera400": "/catalogo/anime/one-piece/remera-400.webp",
+      "remera600": "/catalogo/anime/one-piece/remera-600.webp",
+      "ogImage": "/catalogo/anime/one-piece/remera-og.jpg",
       "extras": []
     },
     {
@@ -3018,20 +3123,20 @@
       "extras": []
     },
     {
-      "id": "pokemon-squarturtle",
-      "name": "Pokemon Squarturtle",
+      "id": "one-piece-luffy",
+      "name": "One Piece Luffy",
       "tags": [],
       "category": "anime",
       "categoryName": "Anime",
       "colors": null,
       "defaultColor": null,
-      "modelo": "/catalogo/anime/pokemon-squarturtle/modelo.webp",
-      "modelo400": "/catalogo/anime/pokemon-squarturtle/modelo-400.webp",
-      "modelo600": "/catalogo/anime/pokemon-squarturtle/modelo-600.webp",
-      "remera": "/catalogo/anime/pokemon-squarturtle/remera.webp",
-      "remera400": "/catalogo/anime/pokemon-squarturtle/remera-400.webp",
-      "remera600": "/catalogo/anime/pokemon-squarturtle/remera-600.webp",
-      "ogImage": "/catalogo/anime/pokemon-squarturtle/remera-og.jpg",
+      "modelo": "/catalogo/anime/one-piece-luffy/modelo.webp",
+      "modelo400": "/catalogo/anime/one-piece-luffy/modelo-400.webp",
+      "modelo600": "/catalogo/anime/one-piece-luffy/modelo-600.webp",
+      "remera": "/catalogo/anime/one-piece-luffy/remera.webp",
+      "remera400": "/catalogo/anime/one-piece-luffy/remera-400.webp",
+      "remera600": "/catalogo/anime/one-piece-luffy/remera-600.webp",
+      "ogImage": "/catalogo/anime/one-piece-luffy/remera-og.jpg",
       "extras": []
     },
     {
@@ -3069,20 +3174,20 @@
       "extras": []
     },
     {
-      "id": "sailor-mars",
-      "name": "Sailor Mars",
+      "id": "pokemon-squarturtle",
+      "name": "Pokemon Squarturtle",
       "tags": [],
       "category": "anime",
       "categoryName": "Anime",
       "colors": null,
       "defaultColor": null,
-      "modelo": "/catalogo/anime/sailor-mars/modelo.webp",
-      "modelo400": "/catalogo/anime/sailor-mars/modelo-400.webp",
-      "modelo600": "/catalogo/anime/sailor-mars/modelo-600.webp",
-      "remera": "/catalogo/anime/sailor-mars/remera.webp",
-      "remera400": "/catalogo/anime/sailor-mars/remera-400.webp",
-      "remera600": "/catalogo/anime/sailor-mars/remera-600.webp",
-      "ogImage": "/catalogo/anime/sailor-mars/remera-og.jpg",
+      "modelo": "/catalogo/anime/pokemon-squarturtle/modelo.webp",
+      "modelo400": "/catalogo/anime/pokemon-squarturtle/modelo-400.webp",
+      "modelo600": "/catalogo/anime/pokemon-squarturtle/modelo-600.webp",
+      "remera": "/catalogo/anime/pokemon-squarturtle/remera.webp",
+      "remera400": "/catalogo/anime/pokemon-squarturtle/remera-400.webp",
+      "remera600": "/catalogo/anime/pokemon-squarturtle/remera-600.webp",
+      "ogImage": "/catalogo/anime/pokemon-squarturtle/remera-og.jpg",
       "extras": []
     },
     {
@@ -3120,20 +3225,20 @@
       "extras": []
     },
     {
-      "id": "sailor-moon",
-      "name": "Sailor Moon",
+      "id": "sailor-mars",
+      "name": "Sailor Mars",
       "tags": [],
       "category": "anime",
       "categoryName": "Anime",
       "colors": null,
       "defaultColor": null,
-      "modelo": "/catalogo/anime/sailor-moon/modelo.webp",
-      "modelo400": "/catalogo/anime/sailor-moon/modelo-400.webp",
-      "modelo600": "/catalogo/anime/sailor-moon/modelo-600.webp",
-      "remera": "/catalogo/anime/sailor-moon/remera.webp",
-      "remera400": "/catalogo/anime/sailor-moon/remera-400.webp",
-      "remera600": "/catalogo/anime/sailor-moon/remera-600.webp",
-      "ogImage": "/catalogo/anime/sailor-moon/remera-og.jpg",
+      "modelo": "/catalogo/anime/sailor-mars/modelo.webp",
+      "modelo400": "/catalogo/anime/sailor-mars/modelo-400.webp",
+      "modelo600": "/catalogo/anime/sailor-mars/modelo-600.webp",
+      "remera": "/catalogo/anime/sailor-mars/remera.webp",
+      "remera400": "/catalogo/anime/sailor-mars/remera-400.webp",
+      "remera600": "/catalogo/anime/sailor-mars/remera-600.webp",
+      "ogImage": "/catalogo/anime/sailor-mars/remera-og.jpg",
       "extras": []
     },
     {
@@ -3171,20 +3276,20 @@
       "extras": []
     },
     {
-      "id": "saint-seiya-ikki",
-      "name": "Saint Seiya Ikki",
+      "id": "sailor-moon",
+      "name": "Sailor Moon",
       "tags": [],
       "category": "anime",
       "categoryName": "Anime",
       "colors": null,
       "defaultColor": null,
-      "modelo": "/catalogo/anime/saint-seiya-ikki/modelo.webp",
-      "modelo400": "/catalogo/anime/saint-seiya-ikki/modelo-400.webp",
-      "modelo600": "/catalogo/anime/saint-seiya-ikki/modelo-600.webp",
-      "remera": "/catalogo/anime/saint-seiya-ikki/remera.webp",
-      "remera400": "/catalogo/anime/saint-seiya-ikki/remera-400.webp",
-      "remera600": "/catalogo/anime/saint-seiya-ikki/remera-600.webp",
-      "ogImage": "/catalogo/anime/saint-seiya-ikki/remera-og.jpg",
+      "modelo": "/catalogo/anime/sailor-moon/modelo.webp",
+      "modelo400": "/catalogo/anime/sailor-moon/modelo-400.webp",
+      "modelo600": "/catalogo/anime/sailor-moon/modelo-600.webp",
+      "remera": "/catalogo/anime/sailor-moon/remera.webp",
+      "remera400": "/catalogo/anime/sailor-moon/remera-400.webp",
+      "remera600": "/catalogo/anime/sailor-moon/remera-600.webp",
+      "ogImage": "/catalogo/anime/sailor-moon/remera-og.jpg",
       "extras": []
     },
     {
@@ -3247,20 +3352,20 @@
       "extras": []
     },
     {
-      "id": "slam-dunk",
-      "name": "Slam Dunk",
+      "id": "saint-seiya-ikki",
+      "name": "Saint Seiya Ikki",
       "tags": [],
       "category": "anime",
       "categoryName": "Anime",
       "colors": null,
       "defaultColor": null,
-      "modelo": "/catalogo/anime/slam-dunk/modelo.webp",
-      "modelo400": "/catalogo/anime/slam-dunk/modelo-400.webp",
-      "modelo600": "/catalogo/anime/slam-dunk/modelo-600.webp",
-      "remera": "/catalogo/anime/slam-dunk/remera.webp",
-      "remera400": "/catalogo/anime/slam-dunk/remera-400.webp",
-      "remera600": "/catalogo/anime/slam-dunk/remera-600.webp",
-      "ogImage": "/catalogo/anime/slam-dunk/remera-og.jpg",
+      "modelo": "/catalogo/anime/saint-seiya-ikki/modelo.webp",
+      "modelo400": "/catalogo/anime/saint-seiya-ikki/modelo-400.webp",
+      "modelo600": "/catalogo/anime/saint-seiya-ikki/modelo-600.webp",
+      "remera": "/catalogo/anime/saint-seiya-ikki/remera.webp",
+      "remera400": "/catalogo/anime/saint-seiya-ikki/remera-400.webp",
+      "remera600": "/catalogo/anime/saint-seiya-ikki/remera-600.webp",
+      "ogImage": "/catalogo/anime/saint-seiya-ikki/remera-og.jpg",
       "extras": []
     },
     {
@@ -3298,34 +3403,21 @@
       "extras": []
     },
     {
-      "id": "slam-dunk-shohoku-entrenamiento",
-      "name": "Slam Dunk Shohoku Entrenamiento",
+      "id": "slam-dunk",
+      "name": "Slam Dunk",
       "tags": [],
       "category": "anime",
       "categoryName": "Anime",
       "colors": null,
       "defaultColor": null,
-      "modelo": "/catalogo/anime/slam-dunk-shohoku-entrenamiento/modelo.webp",
-      "modelo400": "/catalogo/anime/slam-dunk-shohoku-entrenamiento/modelo-400.webp",
-      "modelo600": "/catalogo/anime/slam-dunk-shohoku-entrenamiento/modelo-600.webp",
-      "remera": "/catalogo/anime/slam-dunk-shohoku-entrenamiento/remera.webp",
-      "remera400": "/catalogo/anime/slam-dunk-shohoku-entrenamiento/remera-400.webp",
-      "remera600": "/catalogo/anime/slam-dunk-shohoku-entrenamiento/remera-600.webp",
-      "ogImage": "/catalogo/anime/slam-dunk-shohoku-entrenamiento/remera-og.jpg",
-      "extras": [
-        {
-          "src": "/catalogo/anime/slam-dunk-shohoku-entrenamiento/extra-1-modelo-frente.webp",
-          "label": "Modelo Frente"
-        },
-        {
-          "src": "/catalogo/anime/slam-dunk-shohoku-entrenamiento/extra-2-remera-frente.webp",
-          "label": "Remera Frente"
-        },
-        {
-          "src": "/catalogo/anime/slam-dunk-shohoku-entrenamiento/extra-3-referencia.webp",
-          "label": "Referencia"
-        }
-      ]
+      "modelo": "/catalogo/anime/slam-dunk/modelo.webp",
+      "modelo400": "/catalogo/anime/slam-dunk/modelo-400.webp",
+      "modelo600": "/catalogo/anime/slam-dunk/modelo-600.webp",
+      "remera": "/catalogo/anime/slam-dunk/remera.webp",
+      "remera400": "/catalogo/anime/slam-dunk/remera-400.webp",
+      "remera600": "/catalogo/anime/slam-dunk/remera-600.webp",
+      "ogImage": "/catalogo/anime/slam-dunk/remera-og.jpg",
+      "extras": []
     },
     {
       "id": "rocky",
@@ -3373,6 +3465,36 @@
       "remera600": "/catalogo/musica/linkin-park/remera-600.webp",
       "ogImage": "/catalogo/musica/linkin-park/remera-og.jpg",
       "extras": []
+    },
+    {
+      "id": "slam-dunk-shohoku-entrenamiento",
+      "name": "Slam Dunk Shohoku Entrenamiento",
+      "tags": [],
+      "category": "anime",
+      "categoryName": "Anime",
+      "colors": null,
+      "defaultColor": null,
+      "modelo": "/catalogo/anime/slam-dunk-shohoku-entrenamiento/modelo.webp",
+      "modelo400": "/catalogo/anime/slam-dunk-shohoku-entrenamiento/modelo-400.webp",
+      "modelo600": "/catalogo/anime/slam-dunk-shohoku-entrenamiento/modelo-600.webp",
+      "remera": "/catalogo/anime/slam-dunk-shohoku-entrenamiento/remera.webp",
+      "remera400": "/catalogo/anime/slam-dunk-shohoku-entrenamiento/remera-400.webp",
+      "remera600": "/catalogo/anime/slam-dunk-shohoku-entrenamiento/remera-600.webp",
+      "ogImage": "/catalogo/anime/slam-dunk-shohoku-entrenamiento/remera-og.jpg",
+      "extras": [
+        {
+          "src": "/catalogo/anime/slam-dunk-shohoku-entrenamiento/extra-1-modelo-frente.webp",
+          "label": "Modelo Frente"
+        },
+        {
+          "src": "/catalogo/anime/slam-dunk-shohoku-entrenamiento/extra-2-remera-frente.webp",
+          "label": "Remera Frente"
+        },
+        {
+          "src": "/catalogo/anime/slam-dunk-shohoku-entrenamiento/extra-3-referencia.webp",
+          "label": "Referencia"
+        }
+      ]
     },
     {
       "id": "samurai-jack",
@@ -4073,6 +4195,36 @@
       "extras": []
     },
     {
+      "id": "rob-zombie",
+      "name": "Rob Zombie",
+      "tags": [],
+      "category": "musica",
+      "categoryName": "Música",
+      "colors": {
+        "negro": {
+          "name": "Negro",
+          "hex": "#0a0a0a",
+          "modelo": "/catalogo/musica/rob-zombie/negro/modelo.webp",
+          "modelo400": "/catalogo/musica/rob-zombie/negro/modelo-400.webp",
+          "modelo600": "/catalogo/musica/rob-zombie/negro/modelo-600.webp",
+          "remera": "/catalogo/musica/rob-zombie/negro/remera.webp",
+          "remera400": "/catalogo/musica/rob-zombie/negro/remera-400.webp",
+          "remera600": "/catalogo/musica/rob-zombie/negro/remera-600.webp",
+          "ogImage": "/catalogo/musica/rob-zombie/negro/remera-og.jpg",
+          "extras": []
+        }
+      },
+      "defaultColor": "negro",
+      "modelo": "/catalogo/musica/rob-zombie/negro/modelo.webp",
+      "modelo400": "/catalogo/musica/rob-zombie/negro/modelo-400.webp",
+      "modelo600": "/catalogo/musica/rob-zombie/negro/modelo-600.webp",
+      "remera": "/catalogo/musica/rob-zombie/negro/remera.webp",
+      "remera400": "/catalogo/musica/rob-zombie/negro/remera-400.webp",
+      "remera600": "/catalogo/musica/rob-zombie/negro/remera-600.webp",
+      "ogImage": "/catalogo/musica/rob-zombie/negro/remera-og.jpg",
+      "extras": []
+    },
+    {
       "id": "sepultura",
       "name": "Sepultura",
       "tags": [],
@@ -4172,6 +4324,36 @@
       "remera400": "/catalogo/musica/soulfly/remera-400.webp",
       "remera600": "/catalogo/musica/soulfly/remera-600.webp",
       "ogImage": "/catalogo/musica/soulfly/remera-og.jpg",
+      "extras": []
+    },
+    {
+      "id": "soundgarden",
+      "name": "Soundgarden",
+      "tags": [],
+      "category": "musica",
+      "categoryName": "Música",
+      "colors": {
+        "negro": {
+          "name": "Negro",
+          "hex": "#0a0a0a",
+          "modelo": "/catalogo/musica/soundgarden/negro/modelo.webp",
+          "modelo400": "/catalogo/musica/soundgarden/negro/modelo-400.webp",
+          "modelo600": "/catalogo/musica/soundgarden/negro/modelo-600.webp",
+          "remera": "/catalogo/musica/soundgarden/negro/remera.webp",
+          "remera400": "/catalogo/musica/soundgarden/negro/remera-400.webp",
+          "remera600": "/catalogo/musica/soundgarden/negro/remera-600.webp",
+          "ogImage": "/catalogo/musica/soundgarden/negro/remera-og.jpg",
+          "extras": []
+        }
+      },
+      "defaultColor": "negro",
+      "modelo": "/catalogo/musica/soundgarden/negro/modelo.webp",
+      "modelo400": "/catalogo/musica/soundgarden/negro/modelo-400.webp",
+      "modelo600": "/catalogo/musica/soundgarden/negro/modelo-600.webp",
+      "remera": "/catalogo/musica/soundgarden/negro/remera.webp",
+      "remera400": "/catalogo/musica/soundgarden/negro/remera-400.webp",
+      "remera600": "/catalogo/musica/soundgarden/negro/remera-600.webp",
+      "ogImage": "/catalogo/musica/soundgarden/negro/remera-og.jpg",
       "extras": []
     },
     {
