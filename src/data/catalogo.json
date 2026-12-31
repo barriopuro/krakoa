@@ -40,7 +40,10 @@
     {
       "id": "afro-samurai",
       "name": "Afro Samurai",
-      "tags": [],
+      "tags": [
+        "samurai",
+        "katana"
+      ],
       "category": "anime",
       "categoryName": "Anime",
       "colors": null,
@@ -57,7 +60,11 @@
     {
       "id": "aku-samurai-jack",
       "name": "Aku Samurai Jack",
-      "tags": [],
+      "tags": [
+        "aku",
+        "samurai jack",
+        "cartoon network"
+      ],
       "category": "cine-series",
       "categoryName": "Cine y TV",
       "colors": null,
@@ -74,7 +81,11 @@
     {
       "id": "batman-three-jokers",
       "name": "Batman Three Jokers",
-      "tags": [],
+      "tags": [
+        "guason",
+        "three jokers",
+        "dc"
+      ],
       "category": "comics",
       "categoryName": "Comics",
       "colors": null,
@@ -114,7 +125,10 @@
     {
       "id": "a-perfect-circle",
       "name": "A Perfect Circle",
-      "tags": [],
+      "tags": [
+        "rock",
+        "maynard"
+      ],
       "category": "musica",
       "categoryName": "Música",
       "colors": null,
@@ -131,7 +145,10 @@
     {
       "id": "comodin",
       "name": "Comodin",
-      "tags": [],
+      "tags": [
+        "joker",
+        "carta"
+      ],
       "category": "otros",
       "categoryName": "Otros",
       "colors": null,
@@ -148,7 +165,10 @@
     {
       "id": "bioshock",
       "name": "Bioshock",
-      "tags": [],
+      "tags": [
+        "big daddy",
+        "rapture"
+      ],
       "category": "videojuegos",
       "categoryName": "VideoGames",
       "colors": null,
@@ -165,7 +185,11 @@
     {
       "id": "akira",
       "name": "Akira",
-      "tags": [],
+      "tags": [
+        "manga",
+        "kaneda",
+        "neo tokyo"
+      ],
       "category": "anime",
       "categoryName": "Anime",
       "colors": null,
@@ -182,7 +206,11 @@
     {
       "id": "alien",
       "name": "Alien",
-      "tags": [],
+      "tags": [
+        "xenomorfo",
+        "terror",
+        "ciencia ficcion"
+      ],
       "category": "cine-series",
       "categoryName": "Cine y TV",
       "colors": null,
@@ -199,7 +227,11 @@
     {
       "id": "batman-who-laughs",
       "name": "Batman Who Laughs",
-      "tags": [],
+      "tags": [
+        "batman que rie",
+        "dc",
+        "dark knights"
+      ],
       "category": "comics",
       "categoryName": "Comics",
       "colors": null,
@@ -251,7 +283,10 @@
     {
       "id": "a-tribe-called-quest-low-end-theory",
       "name": "A Tribe Called Quest Low End Theory",
-      "tags": [],
+      "tags": [
+        "rap",
+        "hip hop"
+      ],
       "category": "musica",
       "categoryName": "Música",
       "colors": null,
@@ -268,7 +303,10 @@
     {
       "id": "gatos-true",
       "name": "Gatos True",
-      "tags": [],
+      "tags": [
+        "gatos",
+        "gato"
+      ],
       "category": "otros",
       "categoryName": "Otros",
       "colors": null,
@@ -285,7 +323,10 @@
     {
       "id": "castlevania",
       "name": "Castlevania",
-      "tags": [],
+      "tags": [
+        "belmont",
+        "konami"
+      ],
       "category": "videojuegos",
       "categoryName": "VideoGames",
       "colors": null,
@@ -302,7 +343,11 @@
     {
       "id": "akira-kaneda",
       "name": "Akira Kaneda",
-      "tags": [],
+      "tags": [
+        "manga",
+        "moto",
+        "neo tokyo"
+      ],
       "category": "anime",
       "categoryName": "Anime",
       "colors": null,
@@ -319,7 +364,12 @@
     {
       "id": "animaniacs",
       "name": "Animaniacs",
-      "tags": [],
+      "tags": [
+        "yakko",
+        "wakko",
+        "dot",
+        "warner"
+      ],
       "category": "cine-series",
       "categoryName": "Cine y TV",
       "colors": null,
@@ -336,7 +386,11 @@
     {
       "id": "cazador-2000",
       "name": "Cazador 2000",
-      "tags": [],
+      "tags": [
+        "el cazador",
+        "historieta argentina",
+        "lucas"
+      ],
       "category": "comics",
       "categoryName": "Comics",
       "colors": null,
@@ -375,7 +429,10 @@
     {
       "id": "alice-in-chains",
       "name": "Alice In Chains",
-      "tags": [],
+      "tags": [
+        "grunge",
+        "rock"
+      ],
       "category": "musica",
       "categoryName": "Música",
       "colors": null,
@@ -392,7 +449,11 @@
     {
       "id": "las-malvinas-son-argentinas",
       "name": "Las Malvinas Son Argentinas",
-      "tags": [],
+      "tags": [
+        "malvinas",
+        "argentina",
+        "islas"
+      ],
       "category": "otros",
       "categoryName": "Otros",
       "colors": null,
@@ -409,7 +470,10 @@
     {
       "id": "doom",
       "name": "Doom",
-      "tags": [],
+      "tags": [
+        "doomguy",
+        "shooter"
+      ],
       "category": "videojuegos",
       "categoryName": "VideoGames",
       "colors": null,
@@ -426,7 +490,10 @@
     {
       "id": "akira-kaneda-tetsuo",
       "name": "Akira Kaneda Tetsuo",
-      "tags": [],
+      "tags": [
+        "manga",
+        "neo tokyo"
+      ],
       "category": "anime",
       "categoryName": "Anime",
       "colors": null,
@@ -443,7 +510,10 @@
     {
       "id": "ansiedad-intensamente",
       "name": "Ansiedad Intensamente",
-      "tags": [],
+      "tags": [
+        "inside out",
+        "pixar"
+      ],
       "category": "cine-series",
       "categoryName": "Cine y TV",
       "colors": null,
@@ -460,7 +530,12 @@
     {
       "id": "cazador-90s",
       "name": "Cazador 90s",
-      "tags": [],
+      "tags": [
+        "el cazador",
+        "historieta argentina",
+        "lucas",
+        "90s"
+      ],
       "category": "comics",
       "categoryName": "Comics",
       "colors": null,
@@ -500,7 +575,11 @@
     {
       "id": "alice-in-chains-dog",
       "name": "Alice In Chains Dog",
-      "tags": [],
+      "tags": [
+        "grunge",
+        "rock",
+        "perro"
+      ],
       "category": "musica",
       "categoryName": "Música",
       "colors": null,
@@ -517,7 +596,10 @@
     {
       "id": "lemon-haze",
       "name": "Lemon Haze",
-      "tags": [],
+      "tags": [
+        "cannabis",
+        "weed"
+      ],
       "category": "otros",
       "categoryName": "Otros",
       "colors": {
@@ -547,7 +629,10 @@
     {
       "id": "earthworm-jim",
       "name": "Earthworm Jim",
-      "tags": [],
+      "tags": [
+        "lombriz",
+        "90s"
+      ],
       "category": "videojuegos",
       "categoryName": "VideoGames",
       "colors": null,
@@ -564,7 +649,11 @@
     {
       "id": "death-note",
       "name": "Death Note",
-      "tags": [],
+      "tags": [
+        "manga",
+        "kira",
+        "ryuk"
+      ],
       "category": "anime",
       "categoryName": "Anime",
       "colors": null,
@@ -581,7 +670,11 @@
     {
       "id": "avatar-la-leyenda-de-aang",
       "name": "Avatar La Leyenda De Aang",
-      "tags": [],
+      "tags": [
+        "avatar",
+        "aang",
+        "nickelodeon"
+      ],
       "category": "cine-series",
       "categoryName": "Cine y TV",
       "colors": null,
@@ -598,7 +691,10 @@
     {
       "id": "deadpool",
       "name": "Deadpool",
-      "tags": [],
+      "tags": [
+        "marvel",
+        "wade wilson"
+      ],
       "category": "comics",
       "categoryName": "Comics",
       "colors": null,
@@ -637,7 +733,10 @@
     {
       "id": "bad-brains",
       "name": "Bad Brains",
-      "tags": [],
+      "tags": [
+        "punk",
+        "hardcore"
+      ],
       "category": "musica",
       "categoryName": "Música",
       "colors": null,
@@ -654,7 +753,10 @@
     {
       "id": "pulpo",
       "name": "Pulpo",
-      "tags": [],
+      "tags": [
+        "octopus",
+        "mar"
+      ],
       "category": "otros",
       "categoryName": "Otros",
       "colors": null,
@@ -671,7 +773,10 @@
     {
       "id": "god-of-war",
       "name": "God Of War",
-      "tags": [],
+      "tags": [
+        "kratos",
+        "playstation"
+      ],
       "category": "videojuegos",
       "categoryName": "VideoGames",
       "colors": null,
@@ -688,7 +793,11 @@
     {
       "id": "death-note-light",
       "name": "Death Note Light",
-      "tags": [],
+      "tags": [
+        "manga",
+        "kira",
+        "yagami"
+      ],
       "category": "anime",
       "categoryName": "Anime",
       "colors": null,
@@ -705,7 +814,10 @@
     {
       "id": "beavis-and-butt-head",
       "name": "Beavis And Butt Head",
-      "tags": [],
+      "tags": [
+        "mtv",
+        "90s"
+      ],
       "category": "cine-series",
       "categoryName": "Cine y TV",
       "colors": null,
@@ -722,7 +834,12 @@
     {
       "id": "doctor-doom",
       "name": "Doctor Doom",
-      "tags": [],
+      "tags": [
+        "dr doom",
+        "marvel",
+        "villano",
+        "fantastic four"
+      ],
       "category": "comics",
       "categoryName": "Comics",
       "colors": null,
@@ -761,7 +878,10 @@
     {
       "id": "black-sabbath",
       "name": "Black Sabbath",
-      "tags": [],
+      "tags": [
+        "metal",
+        "ozzy"
+      ],
       "category": "musica",
       "categoryName": "Música",
       "colors": null,
@@ -778,7 +898,11 @@
     {
       "id": "ramen-godzilla",
       "name": "Ramen Godzilla",
-      "tags": [],
+      "tags": [
+        "godzilla",
+        "kaiju",
+        "japon"
+      ],
       "category": "otros",
       "categoryName": "Otros",
       "colors": null,
@@ -795,7 +919,10 @@
     {
       "id": "hollow-knight",
       "name": "Hollow Knight",
-      "tags": [],
+      "tags": [
+        "indie",
+        "metroidvania"
+      ],
       "category": "videojuegos",
       "categoryName": "VideoGames",
       "colors": null,
@@ -812,7 +939,10 @@
     {
       "id": "demon-slayer",
       "name": "Demon Slayer",
-      "tags": [],
+      "tags": [
+        "kimetsu no yaiba",
+        "manga"
+      ],
       "category": "anime",
       "categoryName": "Anime",
       "colors": null,
@@ -829,7 +959,10 @@
     {
       "id": "bebop-y-rocksteady-tortugas-ninja",
       "name": "Bebop Y Rocksteady Tortugas Ninja",
-      "tags": [],
+      "tags": [
+        "tmnt",
+        "villanos"
+      ],
       "category": "cine-series",
       "categoryName": "Cine y TV",
       "colors": null,
@@ -846,7 +979,12 @@
     {
       "id": "dr-doom-trono",
       "name": "Dr Doom Trono",
-      "tags": [],
+      "tags": [
+        "doctor doom",
+        "marvel",
+        "villano",
+        "fantastic four"
+      ],
       "category": "comics",
       "categoryName": "Comics",
       "colors": null,
@@ -886,7 +1024,10 @@
     {
       "id": "black-sabbath-cruz",
       "name": "Black Sabbath Cruz",
-      "tags": [],
+      "tags": [
+        "metal",
+        "ozzy"
+      ],
       "category": "musica",
       "categoryName": "Música",
       "colors": null,
@@ -903,7 +1044,10 @@
     {
       "id": "sapo-ramen",
       "name": "Sapo Ramen",
-      "tags": [],
+      "tags": [
+        "rana",
+        "japon"
+      ],
       "category": "otros",
       "categoryName": "Otros",
       "colors": null,
@@ -920,7 +1064,11 @@
     {
       "id": "hollow-knight-silksong",
       "name": "Hollow Knight Silksong",
-      "tags": [],
+      "tags": [
+        "hornet",
+        "indie",
+        "metroidvania"
+      ],
       "category": "videojuegos",
       "categoryName": "VideoGames",
       "colors": null,
@@ -937,7 +1085,11 @@
     {
       "id": "demon-slayer-tanjiro",
       "name": "Demon Slayer Tanjiro",
-      "tags": [],
+      "tags": [
+        "kimetsu no yaiba",
+        "manga",
+        "kamado"
+      ],
       "category": "anime",
       "categoryName": "Anime",
       "colors": null,
@@ -954,7 +1106,10 @@
     {
       "id": "better-call-saul",
       "name": "Better Call Saul",
-      "tags": [],
+      "tags": [
+        "saul goodman",
+        "breaking bad"
+      ],
       "category": "cine-series",
       "categoryName": "Cine y TV",
       "colors": null,
@@ -971,7 +1126,12 @@
     {
       "id": "joker-golden-era",
       "name": "Joker Golden Era",
-      "tags": [],
+      "tags": [
+        "guason",
+        "dc",
+        "batman",
+        "retro"
+      ],
       "category": "comics",
       "categoryName": "Comics",
       "colors": null,
@@ -1010,7 +1170,10 @@
     {
       "id": "blink-182",
       "name": "Blink 182",
-      "tags": [],
+      "tags": [
+        "punk",
+        "pop punk"
+      ],
       "category": "musica",
       "categoryName": "Música",
       "colors": null,
@@ -1027,7 +1190,9 @@
     {
       "id": "veneno",
       "name": "Veneno",
-      "tags": [],
+      "tags": [
+        "calavera"
+      ],
       "category": "otros",
       "categoryName": "Otros",
       "colors": null,
@@ -1044,7 +1209,11 @@
     {
       "id": "king-of-fighters-iori-yagami",
       "name": "King Of Fighters Iori Yagami",
-      "tags": [],
+      "tags": [
+        "kof",
+        "snk",
+        "pelea"
+      ],
       "category": "videojuegos",
       "categoryName": "VideoGames",
       "colors": null,
@@ -1061,7 +1230,9 @@
     {
       "id": "digimon",
       "name": "Digimon",
-      "tags": [],
+      "tags": [
+        "digital monsters"
+      ],
       "category": "anime",
       "categoryName": "Anime",
       "colors": null,
@@ -1078,7 +1249,10 @@
     {
       "id": "breaking-bad",
       "name": "Breaking Bad",
-      "tags": [],
+      "tags": [
+        "walter white",
+        "jesse pinkman"
+      ],
       "category": "cine-series",
       "categoryName": "Cine y TV",
       "colors": null,
@@ -1095,7 +1269,10 @@
     {
       "id": "mafalda",
       "name": "Mafalda",
-      "tags": [],
+      "tags": [
+        "quino",
+        "historieta argentina"
+      ],
       "category": "comics",
       "categoryName": "Comics",
       "colors": null,
@@ -1134,7 +1311,9 @@
     {
       "id": "bob-marley",
       "name": "Bob Marley",
-      "tags": [],
+      "tags": [
+        "reggae"
+      ],
       "category": "musica",
       "categoryName": "Música",
       "colors": null,
@@ -1151,7 +1330,9 @@
     {
       "id": "kirby",
       "name": "Kirby",
-      "tags": [],
+      "tags": [
+        "nintendo"
+      ],
       "category": "videojuegos",
       "categoryName": "VideoGames",
       "colors": null,
@@ -1168,7 +1349,12 @@
     {
       "id": "dragon-ball-escuela-de-la-tortuga",
       "name": "Dragon Ball Escuela De La Tortuga",
-      "tags": [],
+      "tags": [
+        "dbz",
+        "goku",
+        "roshi",
+        "krillin"
+      ],
       "category": "anime",
       "categoryName": "Anime",
       "colors": null,
@@ -1185,7 +1371,9 @@
     {
       "id": "breaking-bad-heisenberg",
       "name": "Breaking Bad Heisenberg",
-      "tags": [],
+      "tags": [
+        "walter white"
+      ],
       "category": "cine-series",
       "categoryName": "Cine y TV",
       "colors": null,
@@ -1202,7 +1390,10 @@
     {
       "id": "spawn",
       "name": "Spawn",
-      "tags": [],
+      "tags": [
+        "image",
+        "todd mcfarlane"
+      ],
       "category": "comics",
       "categoryName": "Comics",
       "colors": null,
@@ -1258,7 +1449,10 @@
     {
       "id": "bts",
       "name": "Bts",
-      "tags": [],
+      "tags": [
+        "kpop",
+        "k-pop"
+      ],
       "category": "musica",
       "categoryName": "Música",
       "colors": null,
@@ -1275,7 +1469,11 @@
     {
       "id": "megaman",
       "name": "Megaman",
-      "tags": [],
+      "tags": [
+        "mega man",
+        "rockman",
+        "capcom"
+      ],
       "category": "videojuegos",
       "categoryName": "VideoGames",
       "colors": null,
@@ -1292,7 +1490,11 @@
     {
       "id": "dragon-ball-goku",
       "name": "Dragon Ball Goku",
-      "tags": [],
+      "tags": [
+        "dbz",
+        "saiyan",
+        "kakaroto"
+      ],
       "category": "anime",
       "categoryName": "Anime",
       "colors": null,
@@ -1309,7 +1511,11 @@
     {
       "id": "bruce-lee-enter-the-dragon",
       "name": "Bruce Lee Enter The Dragon",
-      "tags": [],
+      "tags": [
+        "operacion dragon",
+        "artes marciales",
+        "kung fu"
+      ],
       "category": "cine-series",
       "categoryName": "Cine y TV",
       "colors": null,
@@ -1326,7 +1532,10 @@
     {
       "id": "spawn-al-simmons",
       "name": "Spawn Al Simmons",
-      "tags": [],
+      "tags": [
+        "image",
+        "todd mcfarlane"
+      ],
       "category": "comics",
       "categoryName": "Comics",
       "colors": null,
@@ -1366,7 +1575,10 @@
     {
       "id": "carajo",
       "name": "Carajo",
-      "tags": [],
+      "tags": [
+        "metal",
+        "rock nacional"
+      ],
       "category": "musica",
       "categoryName": "Música",
       "colors": null,
@@ -1383,7 +1595,11 @@
     {
       "id": "megaman-v2",
       "name": "Megaman V2",
-      "tags": [],
+      "tags": [
+        "mega man",
+        "rockman",
+        "capcom"
+      ],
       "category": "videojuegos",
       "categoryName": "VideoGames",
       "colors": null,
@@ -1400,7 +1616,10 @@
     {
       "id": "dragon-ball-tao-pai-pai",
       "name": "Dragon Ball Tao Pai Pai",
-      "tags": [],
+      "tags": [
+        "dbz",
+        "mercenario"
+      ],
       "category": "anime",
       "categoryName": "Anime",
       "colors": null,
@@ -1417,7 +1636,10 @@
     {
       "id": "cazafantasmas",
       "name": "Cazafantasmas",
-      "tags": [],
+      "tags": [
+        "ghostbusters",
+        "80s"
+      ],
       "category": "cine-series",
       "categoryName": "Cine y TV",
       "colors": null,
@@ -1434,7 +1656,11 @@
     {
       "id": "spiderman-black-suit",
       "name": "Spiderman Black Suit",
-      "tags": [],
+      "tags": [
+        "hombre araña",
+        "traje negro",
+        "marvel"
+      ],
       "category": "comics",
       "categoryName": "Comics",
       "colors": null,
@@ -1474,7 +1700,9 @@
     {
       "id": "celia-cruz",
       "name": "Celia Cruz",
-      "tags": [],
+      "tags": [
+        "salsa"
+      ],
       "category": "musica",
       "categoryName": "Música",
       "colors": null,
@@ -1491,7 +1719,11 @@
     {
       "id": "mortal-kombat-11-sub-zero",
       "name": "Mortal Kombat 11 Sub Zero",
-      "tags": [],
+      "tags": [
+        "mk11",
+        "mk",
+        "pelea"
+      ],
       "category": "videojuegos",
       "categoryName": "VideoGames",
       "colors": null,
@@ -1508,7 +1740,10 @@
     {
       "id": "dragon-ball-z-cell",
       "name": "Dragon Ball Z Cell",
-      "tags": [],
+      "tags": [
+        "dbz",
+        "villano"
+      ],
       "category": "anime",
       "categoryName": "Anime",
       "colors": null,
@@ -1525,7 +1760,10 @@
     {
       "id": "cazafantasmas-poster",
       "name": "Cazafantasmas Poster",
-      "tags": [],
+      "tags": [
+        "ghostbusters",
+        "80s"
+      ],
       "category": "cine-series",
       "categoryName": "Cine y TV",
       "colors": {
@@ -1567,7 +1805,11 @@
     {
       "id": "spiderman-venom",
       "name": "Spiderman Venom",
-      "tags": [],
+      "tags": [
+        "hombre araña",
+        "simbionte",
+        "marvel"
+      ],
       "category": "comics",
       "categoryName": "Comics",
       "colors": null,
@@ -1604,7 +1846,9 @@
     {
       "id": "charly-garcia",
       "name": "Charly Garcia",
-      "tags": [],
+      "tags": [
+        "rock nacional"
+      ],
       "category": "musica",
       "categoryName": "Música",
       "colors": null,
@@ -1621,7 +1865,10 @@
     {
       "id": "mortal-kombat-raiden",
       "name": "Mortal Kombat Raiden",
-      "tags": [],
+      "tags": [
+        "mk",
+        "pelea"
+      ],
       "category": "videojuegos",
       "categoryName": "VideoGames",
       "colors": null,
@@ -1638,7 +1885,10 @@
     {
       "id": "dragon-ball-z-gohan",
       "name": "Dragon Ball Z Gohan",
-      "tags": [],
+      "tags": [
+        "dbz",
+        "saiyan"
+      ],
       "category": "anime",
       "categoryName": "Anime",
       "colors": null,
@@ -1655,7 +1905,10 @@
     {
       "id": "chicas-superpoderosas",
       "name": "Chicas Superpoderosas",
-      "tags": [],
+      "tags": [
+        "powerpuff girls",
+        "cartoon network"
+      ],
       "category": "cine-series",
       "categoryName": "Cine y TV",
       "colors": null,
@@ -1672,7 +1925,11 @@
     {
       "id": "the-batman",
       "name": "The Batman",
-      "tags": [],
+      "tags": [
+        "dc",
+        "gotham",
+        "caballero de la noche"
+      ],
       "category": "comics",
       "categoryName": "Comics",
       "colors": null,
@@ -1710,7 +1967,10 @@
     {
       "id": "cypress-hill",
       "name": "Cypress Hill",
-      "tags": [],
+      "tags": [
+        "rap",
+        "hip hop"
+      ],
       "category": "musica",
       "categoryName": "Música",
       "colors": null,
@@ -1727,7 +1987,10 @@
     {
       "id": "mortal-kombat-reptile",
       "name": "Mortal Kombat Reptile",
-      "tags": [],
+      "tags": [
+        "mk",
+        "pelea"
+      ],
       "category": "videojuegos",
       "categoryName": "VideoGames",
       "colors": null,
@@ -1744,7 +2007,11 @@
     {
       "id": "dragon-ball-z-piccoro",
       "name": "Dragon Ball Z Piccoro",
-      "tags": [],
+      "tags": [
+        "dbz",
+        "piccolo",
+        "namek"
+      ],
       "category": "anime",
       "categoryName": "Anime",
       "colors": null,
@@ -1761,7 +2028,10 @@
     {
       "id": "coraje-el-perro-cobarde",
       "name": "Coraje El Perro Cobarde",
-      "tags": [],
+      "tags": [
+        "courage",
+        "cartoon network"
+      ],
       "category": "cine-series",
       "categoryName": "Cine y TV",
       "colors": null,
@@ -1778,7 +2048,11 @@
     {
       "id": "the-joker",
       "name": "The Joker",
-      "tags": [],
+      "tags": [
+        "guason",
+        "dc",
+        "batman"
+      ],
       "category": "comics",
       "categoryName": "Comics",
       "colors": null,
@@ -1815,7 +2089,10 @@
     {
       "id": "cypress-hill-insane-in-the-brain",
       "name": "Cypress Hill Insane In The Brain",
-      "tags": [],
+      "tags": [
+        "rap",
+        "hip hop"
+      ],
       "category": "musica",
       "categoryName": "Música",
       "colors": null,
@@ -1832,7 +2109,10 @@
     {
       "id": "mortal-kombat-sub-zero",
       "name": "Mortal Kombat Sub Zero",
-      "tags": [],
+      "tags": [
+        "mk",
+        "pelea"
+      ],
       "category": "videojuegos",
       "categoryName": "VideoGames",
       "colors": null,
@@ -1849,7 +2129,10 @@
     {
       "id": "dragon-ball-z-vegeta",
       "name": "Dragon Ball Z Vegeta",
-      "tags": [],
+      "tags": [
+        "dbz",
+        "saiyan"
+      ],
       "category": "anime",
       "categoryName": "Anime",
       "colors": null,
@@ -1866,7 +2149,11 @@
     {
       "id": "don-corleone-el-padrino",
       "name": "Don Corleone El Padrino",
-      "tags": [],
+      "tags": [
+        "godfather",
+        "vito",
+        "mafia"
+      ],
       "category": "cine-series",
       "categoryName": "Cine y TV",
       "colors": null,
@@ -1883,7 +2170,11 @@
     {
       "id": "the-punisher",
       "name": "The Punisher",
-      "tags": [],
+      "tags": [
+        "el castigador",
+        "frank castle",
+        "marvel"
+      ],
       "category": "comics",
       "categoryName": "Comics",
       "colors": null,
@@ -1900,7 +2191,9 @@
     {
       "id": "daft-punk",
       "name": "Daft Punk",
-      "tags": [],
+      "tags": [
+        "electronica"
+      ],
       "category": "musica",
       "categoryName": "Música",
       "colors": null,
@@ -1917,7 +2210,10 @@
     {
       "id": "neo-geo-snk",
       "name": "Neo Geo Snk",
-      "tags": [],
+      "tags": [
+        "arcade",
+        "retro"
+      ],
       "category": "videojuegos",
       "categoryName": "VideoGames",
       "colors": null,
@@ -1934,7 +2230,11 @@
     {
       "id": "eva-01-complementado-evangelion",
       "name": "Eva 01 Complementado Evangelion",
-      "tags": [],
+      "tags": [
+        "eva",
+        "nge",
+        "mecha"
+      ],
       "category": "anime",
       "categoryName": "Anime",
       "colors": null,
@@ -1951,7 +2251,10 @@
     {
       "id": "ed-edd-y-eddy",
       "name": "Ed Edd Y Eddy",
-      "tags": [],
+      "tags": [
+        "ed edd n eddy",
+        "cartoon network"
+      ],
       "category": "cine-series",
       "categoryName": "Cine y TV",
       "colors": null,
@@ -1968,7 +2271,13 @@
     {
       "id": "tortugas-ninja",
       "name": "Tortugas Ninja",
-      "tags": [],
+      "tags": [
+        "tmnt",
+        "leonardo",
+        "raphael",
+        "donatello",
+        "michelangelo"
+      ],
       "category": "comics",
       "categoryName": "Comics",
       "colors": null,
@@ -1985,7 +2294,10 @@
     {
       "id": "dano",
       "name": "Dano",
-      "tags": [],
+      "tags": [
+        "rap",
+        "hip hop"
+      ],
       "category": "musica",
       "categoryName": "Música",
       "colors": null,
@@ -2002,7 +2314,11 @@
     {
       "id": "pac-man",
       "name": "Pac Man",
-      "tags": [],
+      "tags": [
+        "pacman",
+        "arcade",
+        "retro"
+      ],
       "category": "videojuegos",
       "categoryName": "VideoGames",
       "colors": {
@@ -2032,7 +2348,12 @@
     {
       "id": "eva-01-evangelion",
       "name": "Eva 01 Evangelion",
-      "tags": [],
+      "tags": [
+        "eva",
+        "nge",
+        "mecha",
+        "shinji"
+      ],
       "category": "anime",
       "categoryName": "Anime",
       "colors": null,
@@ -2049,7 +2370,11 @@
     {
       "id": "el-se-or-de-los-anillos",
       "name": "El Señor De Los Anillos",
-      "tags": [],
+      "tags": [
+        "lord of the rings",
+        "lotr",
+        "tolkien"
+      ],
       "category": "cine-series",
       "categoryName": "Cine y TV",
       "colors": null,
@@ -2066,7 +2391,10 @@
     {
       "id": "tortugas-ninja-maestro-splinter",
       "name": "Tortugas Ninja Maestro Splinter",
-      "tags": [],
+      "tags": [
+        "tmnt",
+        "astilla"
+      ],
       "category": "comics",
       "categoryName": "Comics",
       "colors": null,
@@ -2083,7 +2411,10 @@
     {
       "id": "deftones",
       "name": "Deftones",
-      "tags": [],
+      "tags": [
+        "nu metal",
+        "metal"
+      ],
       "category": "musica",
       "categoryName": "Música",
       "colors": null,
@@ -2100,7 +2431,10 @@
     {
       "id": "pokemon-red-charizard",
       "name": "Pokemon Red Charizard",
-      "tags": [],
+      "tags": [
+        "nintendo",
+        "game boy"
+      ],
       "category": "videojuegos",
       "categoryName": "VideoGames",
       "colors": null,
@@ -2117,7 +2451,12 @@
     {
       "id": "eva-01-longinus-evangelion",
       "name": "Eva 01 Longinus Evangelion",
-      "tags": [],
+      "tags": [
+        "eva",
+        "nge",
+        "mecha",
+        "lanza"
+      ],
       "category": "anime",
       "categoryName": "Anime",
       "colors": null,
@@ -2134,7 +2473,10 @@
     {
       "id": "freddy-krueger-nightmare-on-elm-street",
       "name": "Freddy Krueger Nightmare On Elm Street",
-      "tags": [],
+      "tags": [
+        "pesadilla en elm street",
+        "terror"
+      ],
       "category": "cine-series",
       "categoryName": "Cine y TV",
       "colors": null,
@@ -2151,7 +2493,11 @@
     {
       "id": "tortugas-ninja-shredder",
       "name": "Tortugas Ninja Shredder",
-      "tags": [],
+      "tags": [
+        "tmnt",
+        "destructor",
+        "villano"
+      ],
       "category": "comics",
       "categoryName": "Comics",
       "colors": null,
@@ -2168,7 +2514,10 @@
     {
       "id": "deftones-adrenaline",
       "name": "Deftones Adrenaline",
-      "tags": [],
+      "tags": [
+        "nu metal",
+        "metal"
+      ],
       "category": "musica",
       "categoryName": "Música",
       "colors": null,
@@ -2185,7 +2534,11 @@
     {
       "id": "resident-evil-nemesis",
       "name": "Resident Evil Nemesis",
-      "tags": [],
+      "tags": [
+        "biohazard",
+        "capcom",
+        "terror"
+      ],
       "category": "videojuegos",
       "categoryName": "VideoGames",
       "colors": null,
@@ -2202,7 +2555,11 @@
     {
       "id": "ghost-in-the-shell",
       "name": "Ghost In The Shell",
-      "tags": [],
+      "tags": [
+        "motoko",
+        "major",
+        "cyberpunk"
+      ],
       "category": "anime",
       "categoryName": "Anime",
       "colors": null,
@@ -2219,7 +2576,11 @@
     {
       "id": "friday-13th",
       "name": "Friday 13th",
-      "tags": [],
+      "tags": [
+        "viernes 13",
+        "jason",
+        "terror"
+      ],
       "category": "cine-series",
       "categoryName": "Cine y TV",
       "colors": null,
@@ -2236,7 +2597,10 @@
     {
       "id": "x-men",
       "name": "X Men",
-      "tags": [],
+      "tags": [
+        "marvel",
+        "mutantes"
+      ],
       "category": "comics",
       "categoryName": "Comics",
       "colors": null,
@@ -2253,7 +2617,10 @@
     {
       "id": "depeche-mode",
       "name": "Depeche Mode",
-      "tags": [],
+      "tags": [
+        "synth pop",
+        "80s"
+      ],
       "category": "musica",
       "categoryName": "Música",
       "colors": null,
@@ -2270,7 +2637,11 @@
     {
       "id": "resident-evil-umbrella-co",
       "name": "Resident Evil Umbrella.co",
-      "tags": [],
+      "tags": [
+        "umbrella corporation",
+        "biohazard",
+        "capcom"
+      ],
       "category": "videojuegos",
       "categoryName": "VideoGames",
       "colors": null,
@@ -2287,7 +2658,11 @@
     {
       "id": "hajime-no-ippo",
       "name": "Hajime No Ippo",
-      "tags": [],
+      "tags": [
+        "boxeo",
+        "ippo",
+        "manga"
+      ],
       "category": "anime",
       "categoryName": "Anime",
       "colors": null,
@@ -2304,7 +2679,11 @@
     {
       "id": "friday-13th-jason",
       "name": "Friday 13th Jason",
-      "tags": [],
+      "tags": [
+        "viernes 13",
+        "voorhees",
+        "terror"
+      ],
       "category": "cine-series",
       "categoryName": "Cine y TV",
       "colors": null,
@@ -2321,7 +2700,10 @@
     {
       "id": "x-men-uncanny",
       "name": "X Men Uncanny",
-      "tags": [],
+      "tags": [
+        "marvel",
+        "mutantes"
+      ],
       "category": "comics",
       "categoryName": "Comics",
       "colors": null,
@@ -2338,7 +2720,9 @@
     {
       "id": "fito-paez",
       "name": "Fito Paez",
-      "tags": [],
+      "tags": [
+        "rock nacional"
+      ],
       "category": "musica",
       "categoryName": "Música",
       "colors": null,
@@ -2355,7 +2739,10 @@
     {
       "id": "silent-hill-pyramid-head",
       "name": "Silent Hill Pyramid Head",
-      "tags": [],
+      "tags": [
+        "konami",
+        "terror"
+      ],
       "category": "videojuegos",
       "categoryName": "VideoGames",
       "colors": null,
@@ -2372,7 +2759,11 @@
     {
       "id": "hellsing",
       "name": "Hellsing",
-      "tags": [],
+      "tags": [
+        "vampiro",
+        "alucard",
+        "manga"
+      ],
       "category": "anime",
       "categoryName": "Anime",
       "colors": null,
@@ -2389,7 +2780,10 @@
     {
       "id": "hellboy",
       "name": "Hellboy",
-      "tags": [],
+      "tags": [
+        "comic",
+        "mike mignola"
+      ],
       "category": "cine-series",
       "categoryName": "Cine y TV",
       "colors": null,
@@ -2406,7 +2800,12 @@
     {
       "id": "x-men-wolverine",
       "name": "X Men Wolverine",
-      "tags": [],
+      "tags": [
+        "marvel",
+        "mutantes",
+        "logan",
+        "guepardo"
+      ],
       "category": "comics",
       "categoryName": "Comics",
       "colors": null,
@@ -2423,7 +2822,10 @@
     {
       "id": "foo-fighters",
       "name": "Foo Fighters",
-      "tags": [],
+      "tags": [
+        "rock",
+        "dave grohl"
+      ],
       "category": "musica",
       "categoryName": "Música",
       "colors": null,
@@ -2440,7 +2842,10 @@
     {
       "id": "sonic-the-hedgehog",
       "name": "Sonic The Hedgehog",
-      "tags": [],
+      "tags": [
+        "sega",
+        "erizo"
+      ],
       "category": "videojuegos",
       "categoryName": "VideoGames",
       "colors": {
@@ -2470,7 +2875,10 @@
     {
       "id": "hellsing-alucard",
       "name": "Hellsing Alucard",
-      "tags": [],
+      "tags": [
+        "vampiro",
+        "manga"
+      ],
       "category": "anime",
       "categoryName": "Anime",
       "colors": null,
@@ -2487,7 +2895,11 @@
     {
       "id": "it",
       "name": "It",
-      "tags": [],
+      "tags": [
+        "pennywise",
+        "payaso",
+        "terror"
+      ],
       "category": "cine-series",
       "categoryName": "Cine y TV",
       "colors": null,
@@ -2504,7 +2916,11 @@
     {
       "id": "x-men-x-factor-x-force-apocalipsis",
       "name": "X Men X Factor X Force Apocalipsis",
-      "tags": [],
+      "tags": [
+        "marvel",
+        "mutantes",
+        "apocalypse"
+      ],
       "category": "comics",
       "categoryName": "Comics",
       "colors": null,
@@ -2521,7 +2937,9 @@
     {
       "id": "fortunate-youth",
       "name": "Fortunate Youth",
-      "tags": [],
+      "tags": [
+        "reggae"
+      ],
       "category": "musica",
       "categoryName": "Música",
       "colors": null,
@@ -2538,7 +2956,11 @@
     {
       "id": "splatterhouse",
       "name": "Splatterhouse",
-      "tags": [],
+      "tags": [
+        "arcade",
+        "terror",
+        "retro"
+      ],
       "category": "videojuegos",
       "categoryName": "VideoGames",
       "colors": null,
@@ -2555,7 +2977,11 @@
     {
       "id": "hellsing-v2",
       "name": "Hellsing V2",
-      "tags": [],
+      "tags": [
+        "vampiro",
+        "alucard",
+        "manga"
+      ],
       "category": "anime",
       "categoryName": "Anime",
       "colors": null,
@@ -2572,7 +2998,11 @@
     {
       "id": "joker-batman-dark-knight",
       "name": "Joker Batman Dark Knight",
-      "tags": [],
+      "tags": [
+        "guason",
+        "heath ledger",
+        "caballero de la noche"
+      ],
       "category": "cine-series",
       "categoryName": "Cine y TV",
       "colors": null,
@@ -2589,7 +3019,10 @@
     {
       "id": "gorillaz",
       "name": "Gorillaz",
-      "tags": [],
+      "tags": [
+        "pop",
+        "rock alternativo"
+      ],
       "category": "musica",
       "categoryName": "Música",
       "colors": null,
@@ -2606,7 +3039,10 @@
     {
       "id": "street-fighter-dhalsim",
       "name": "Street Fighter Dhalsim",
-      "tags": [],
+      "tags": [
+        "capcom",
+        "pelea"
+      ],
       "category": "videojuegos",
       "categoryName": "VideoGames",
       "colors": null,
@@ -2623,7 +3059,11 @@
     {
       "id": "naruto-erosenin",
       "name": "Naruto Erosenin",
-      "tags": [],
+      "tags": [
+        "jiraiya",
+        "shippuden",
+        "manga"
+      ],
       "category": "anime",
       "categoryName": "Anime",
       "colors": null,
@@ -2640,7 +3080,11 @@
     {
       "id": "karate-kid",
       "name": "Karate Kid",
-      "tags": [],
+      "tags": [
+        "miyagi",
+        "daniel larusso",
+        "cobra kai"
+      ],
       "category": "cine-series",
       "categoryName": "Cine y TV",
       "colors": null,
@@ -2657,7 +3101,11 @@
     {
       "id": "green-day-burnout",
       "name": "Green Day Burnout",
-      "tags": [],
+      "tags": [
+        "punk",
+        "pop punk",
+        "dookie"
+      ],
       "category": "musica",
       "categoryName": "Música",
       "colors": null,
@@ -2674,7 +3122,10 @@
     {
       "id": "super-mario-bros",
       "name": "Super Mario Bros",
-      "tags": [],
+      "tags": [
+        "nintendo",
+        "retro"
+      ],
       "category": "videojuegos",
       "categoryName": "VideoGames",
       "colors": null,
@@ -2691,7 +3142,11 @@
     {
       "id": "naruto-gaara",
       "name": "Naruto Gaara",
-      "tags": [],
+      "tags": [
+        "shippuden",
+        "arena",
+        "manga"
+      ],
       "category": "anime",
       "categoryName": "Anime",
       "colors": null,
@@ -2708,7 +3163,10 @@
     {
       "id": "los-simpsons-mr-chispa",
       "name": "Los Simpsons Mr Chispa",
-      "tags": [],
+      "tags": [
+        "simpsons",
+        "homero"
+      ],
       "category": "cine-series",
       "categoryName": "Cine y TV",
       "colors": null,
@@ -2725,7 +3183,10 @@
     {
       "id": "guns-and-roses",
       "name": "Guns And Roses",
-      "tags": [],
+      "tags": [
+        "hard rock",
+        "guns n roses"
+      ],
       "category": "musica",
       "categoryName": "Música",
       "colors": null,
@@ -2742,7 +3203,12 @@
     {
       "id": "the-king-of-fighters-97",
       "name": "The King Of Fighters 97",
-      "tags": [],
+      "tags": [
+        "kof",
+        "kof 97",
+        "snk",
+        "pelea"
+      ],
       "category": "videojuegos",
       "categoryName": "VideoGames",
       "colors": null,
@@ -2759,7 +3225,11 @@
     {
       "id": "naruto-rasengan",
       "name": "Naruto Rasengan",
-      "tags": [],
+      "tags": [
+        "shippuden",
+        "ninja",
+        "manga"
+      ],
       "category": "anime",
       "categoryName": "Anime",
       "colors": {
@@ -2789,7 +3259,10 @@
     {
       "id": "mojo-jojo",
       "name": "Mojo Jojo",
-      "tags": [],
+      "tags": [
+        "chicas superpoderosas",
+        "cartoon network"
+      ],
       "category": "cine-series",
       "categoryName": "Cine y TV",
       "colors": null,
@@ -2806,7 +3279,10 @@
     {
       "id": "gustavo-cerati",
       "name": "Gustavo Cerati",
-      "tags": [],
+      "tags": [
+        "soda stereo",
+        "rock nacional"
+      ],
       "category": "musica",
       "categoryName": "Música",
       "colors": null,
@@ -2823,7 +3299,11 @@
     {
       "id": "the-last-of-us",
       "name": "The Last Of Us",
-      "tags": [],
+      "tags": [
+        "tlou",
+        "joel",
+        "ellie"
+      ],
       "category": "videojuegos",
       "categoryName": "VideoGames",
       "colors": null,
@@ -2840,7 +3320,11 @@
     {
       "id": "naruto-rock-lee",
       "name": "Naruto Rock Lee",
-      "tags": [],
+      "tags": [
+        "shippuden",
+        "ninja",
+        "manga"
+      ],
       "category": "anime",
       "categoryName": "Anime",
       "colors": null,
@@ -2857,7 +3341,10 @@
     {
       "id": "monstars-space-jam",
       "name": "Monstars Space Jam",
-      "tags": [],
+      "tags": [
+        "looney tunes",
+        "basquet"
+      ],
       "category": "cine-series",
       "categoryName": "Cine y TV",
       "colors": null,
@@ -2874,7 +3361,10 @@
     {
       "id": "indio-solari",
       "name": "Indio Solari",
-      "tags": [],
+      "tags": [
+        "redondos",
+        "rock nacional"
+      ],
       "category": "musica",
       "categoryName": "Música",
       "colors": null,
@@ -2891,7 +3381,10 @@
     {
       "id": "the-legend-of-zelda",
       "name": "The Legend Of Zelda",
-      "tags": [],
+      "tags": [
+        "link",
+        "nintendo"
+      ],
       "category": "videojuegos",
       "categoryName": "VideoGames",
       "colors": null,
@@ -2908,7 +3401,11 @@
     {
       "id": "naruto-rock-lee-drunken-taijutsu",
       "name": "Naruto Rock Lee Drunken Taijutsu",
-      "tags": [],
+      "tags": [
+        "shippuden",
+        "ninja",
+        "puño borracho"
+      ],
       "category": "anime",
       "categoryName": "Anime",
       "colors": null,
@@ -2925,7 +3422,10 @@
     {
       "id": "motoratones-de-marte",
       "name": "Motoratones De Marte",
-      "tags": [],
+      "tags": [
+        "biker mice from mars",
+        "90s"
+      ],
       "category": "cine-series",
       "categoryName": "Cine y TV",
       "colors": null,
@@ -2942,7 +3442,11 @@
     {
       "id": "janis-joplin",
       "name": "Janis Joplin",
-      "tags": [],
+      "tags": [
+        "blues",
+        "rock",
+        "60s"
+      ],
       "category": "musica",
       "categoryName": "Música",
       "colors": null,
@@ -2959,7 +3463,11 @@
     {
       "id": "zelda-hyrule-icons",
       "name": "Zelda Hyrule Icons",
-      "tags": [],
+      "tags": [
+        "link",
+        "nintendo",
+        "trifuerza"
+      ],
       "category": "videojuegos",
       "categoryName": "VideoGames",
       "colors": null,
@@ -2976,7 +3484,12 @@
     {
       "id": "naruto-uchiha-clan",
       "name": "Naruto Uchiha Clan",
-      "tags": [],
+      "tags": [
+        "shippuden",
+        "sasuke",
+        "itachi",
+        "sharingan"
+      ],
       "category": "anime",
       "categoryName": "Anime",
       "colors": null,
@@ -2993,7 +3506,11 @@
     {
       "id": "mumm-rah-thundercats",
       "name": "Mumm Rah Thundercats",
-      "tags": [],
+      "tags": [
+        "munra",
+        "felinos cosmicos",
+        "80s"
+      ],
       "category": "cine-series",
       "categoryName": "Cine y TV",
       "colors": null,
@@ -3010,7 +3527,11 @@
     {
       "id": "jimi-hendrix",
       "name": "Jimi Hendrix",
-      "tags": [],
+      "tags": [
+        "rock",
+        "guitarra",
+        "60s"
+      ],
       "category": "musica",
       "categoryName": "Música",
       "colors": null,
@@ -3027,7 +3548,11 @@
     {
       "id": "zelda-ocarina-of-time-eponas-song",
       "name": "Zelda Ocarina Of Time Eponas Song",
-      "tags": [],
+      "tags": [
+        "link",
+        "epona",
+        "nintendo 64"
+      ],
       "category": "videojuegos",
       "categoryName": "VideoGames",
       "colors": null,
@@ -3044,7 +3569,11 @@
     {
       "id": "one-piece",
       "name": "One Piece",
-      "tags": [],
+      "tags": [
+        "luffy",
+        "pirata",
+        "manga"
+      ],
       "category": "anime",
       "categoryName": "Anime",
       "colors": null,
@@ -3061,7 +3590,9 @@
     {
       "id": "peaky-blinders",
       "name": "Peaky Blinders",
-      "tags": [],
+      "tags": [
+        "tommy shelby"
+      ],
       "category": "cine-series",
       "categoryName": "Cine y TV",
       "colors": {
@@ -3091,7 +3622,11 @@
     {
       "id": "joey-jordison",
       "name": "Joey Jordison",
-      "tags": [],
+      "tags": [
+        "slipknot",
+        "metal",
+        "bateria"
+      ],
       "category": "musica",
       "categoryName": "Música",
       "colors": null,
@@ -3108,7 +3643,11 @@
     {
       "id": "zelda-the-minish-cap",
       "name": "Zelda The Minish Cap",
-      "tags": [],
+      "tags": [
+        "link",
+        "nintendo",
+        "game boy advance"
+      ],
       "category": "videojuegos",
       "categoryName": "VideoGames",
       "colors": null,
@@ -3125,7 +3664,11 @@
     {
       "id": "one-piece-luffy",
       "name": "One Piece Luffy",
-      "tags": [],
+      "tags": [
+        "pirata",
+        "sombrero de paja",
+        "manga"
+      ],
       "category": "anime",
       "categoryName": "Anime",
       "colors": null,
@@ -3142,7 +3685,10 @@
     {
       "id": "pinky-y-cerebro",
       "name": "Pinky Y Cerebro",
-      "tags": [],
+      "tags": [
+        "pinky and the brain",
+        "warner"
+      ],
       "category": "cine-series",
       "categoryName": "Cine y TV",
       "colors": null,
@@ -3159,7 +3705,9 @@
     {
       "id": "la-renga",
       "name": "La Renga",
-      "tags": [],
+      "tags": [
+        "rock nacional"
+      ],
       "category": "musica",
       "categoryName": "Música",
       "colors": null,
@@ -3176,7 +3724,11 @@
     {
       "id": "pokemon-squarturtle",
       "name": "Pokemon Squarturtle",
-      "tags": [],
+      "tags": [
+        "squirtle",
+        "pikachu",
+        "nintendo"
+      ],
       "category": "anime",
       "categoryName": "Anime",
       "colors": null,
@@ -3193,7 +3745,10 @@
     {
       "id": "predator",
       "name": "Predator",
-      "tags": [],
+      "tags": [
+        "depredador",
+        "ciencia ficcion"
+      ],
       "category": "cine-series",
       "categoryName": "Cine y TV",
       "colors": null,
@@ -3210,7 +3765,10 @@
     {
       "id": "la-renga-mapa",
       "name": "La Renga Mapa",
-      "tags": [],
+      "tags": [
+        "rock nacional",
+        "argentina"
+      ],
       "category": "musica",
       "categoryName": "Música",
       "colors": null,
@@ -3227,7 +3785,10 @@
     {
       "id": "sailor-mars",
       "name": "Sailor Mars",
-      "tags": [],
+      "tags": [
+        "sailor moon",
+        "rei"
+      ],
       "category": "anime",
       "categoryName": "Anime",
       "colors": null,
@@ -3244,7 +3805,10 @@
     {
       "id": "pulp-fiction",
       "name": "Pulp Fiction",
-      "tags": [],
+      "tags": [
+        "tarantino",
+        "tiempos violentos"
+      ],
       "category": "cine-series",
       "categoryName": "Cine y TV",
       "colors": null,
@@ -3261,7 +3825,10 @@
     {
       "id": "lemmy-kilmister",
       "name": "Lemmy Kilmister",
-      "tags": [],
+      "tags": [
+        "motorhead",
+        "metal"
+      ],
       "category": "musica",
       "categoryName": "Música",
       "colors": null,
@@ -3278,7 +3845,10 @@
     {
       "id": "sailor-moon",
       "name": "Sailor Moon",
-      "tags": [],
+      "tags": [
+        "serena",
+        "usagi"
+      ],
       "category": "anime",
       "categoryName": "Anime",
       "colors": null,
@@ -3295,7 +3865,10 @@
     {
       "id": "quien-enga-a-roger-rabbit",
       "name": "Quien Engañó A Roger Rabbit",
-      "tags": [],
+      "tags": [
+        "roger rabbit",
+        "jessica"
+      ],
       "category": "cine-series",
       "categoryName": "Cine y TV",
       "colors": null,
@@ -3312,7 +3885,9 @@
     {
       "id": "limp-bizkit-major-league-logo",
       "name": "Limp Bizkit Major League Logo",
-      "tags": [],
+      "tags": [
+        "nu metal"
+      ],
       "category": "musica",
       "categoryName": "Música",
       "colors": {
@@ -3354,7 +3929,10 @@
     {
       "id": "saint-seiya-ikki",
       "name": "Saint Seiya Ikki",
-      "tags": [],
+      "tags": [
+        "caballeros del zodiaco",
+        "fenix"
+      ],
       "category": "anime",
       "categoryName": "Anime",
       "colors": null,
@@ -3371,7 +3949,10 @@
     {
       "id": "robocop",
       "name": "Robocop",
-      "tags": [],
+      "tags": [
+        "80s",
+        "ciencia ficcion"
+      ],
       "category": "cine-series",
       "categoryName": "Cine y TV",
       "colors": null,
@@ -3388,7 +3969,9 @@
     {
       "id": "limp-bizkit-significant-other",
       "name": "Limp Bizkit Significant Other",
-      "tags": [],
+      "tags": [
+        "nu metal"
+      ],
       "category": "musica",
       "categoryName": "Música",
       "colors": null,
@@ -3405,7 +3988,11 @@
     {
       "id": "slam-dunk",
       "name": "Slam Dunk",
-      "tags": [],
+      "tags": [
+        "basquet",
+        "basket",
+        "manga"
+      ],
       "category": "anime",
       "categoryName": "Anime",
       "colors": null,
@@ -3422,7 +4009,11 @@
     {
       "id": "rocky",
       "name": "Rocky",
-      "tags": [],
+      "tags": [
+        "balboa",
+        "stallone",
+        "boxeo"
+      ],
       "category": "cine-series",
       "categoryName": "Cine y TV",
       "colors": {
@@ -3452,7 +4043,9 @@
     {
       "id": "linkin-park",
       "name": "Linkin Park",
-      "tags": [],
+      "tags": [
+        "nu metal"
+      ],
       "category": "musica",
       "categoryName": "Música",
       "colors": null,
@@ -3469,7 +4062,11 @@
     {
       "id": "slam-dunk-shohoku-entrenamiento",
       "name": "Slam Dunk Shohoku Entrenamiento",
-      "tags": [],
+      "tags": [
+        "basquet",
+        "basket",
+        "sakuragi"
+      ],
       "category": "anime",
       "categoryName": "Anime",
       "colors": null,
@@ -3499,7 +4096,10 @@
     {
       "id": "samurai-jack",
       "name": "Samurai Jack",
-      "tags": [],
+      "tags": [
+        "cartoon network",
+        "katana"
+      ],
       "category": "cine-series",
       "categoryName": "Cine y TV",
       "colors": null,
@@ -3516,7 +4116,9 @@
     {
       "id": "linkin-park-hybrid-theory",
       "name": "Linkin Park Hybrid Theory",
-      "tags": [],
+      "tags": [
+        "nu metal"
+      ],
       "category": "musica",
       "categoryName": "Música",
       "colors": null,
@@ -3533,7 +4135,11 @@
     {
       "id": "scarface",
       "name": "Scarface",
-      "tags": [],
+      "tags": [
+        "caracortada",
+        "tony montana",
+        "al pacino"
+      ],
       "category": "cine-series",
       "categoryName": "Cine y TV",
       "colors": null,
@@ -3550,7 +4156,9 @@
     {
       "id": "linkin-park-meteora",
       "name": "Linkin Park Meteora",
-      "tags": [],
+      "tags": [
+        "nu metal"
+      ],
       "category": "musica",
       "categoryName": "Música",
       "colors": null,
@@ -3567,7 +4175,10 @@
     {
       "id": "scooby-doo",
       "name": "Scooby Doo",
-      "tags": [],
+      "tags": [
+        "shaggy",
+        "misterio"
+      ],
       "category": "cine-series",
       "categoryName": "Cine y TV",
       "colors": null,
@@ -3584,7 +4195,11 @@
     {
       "id": "los-fabulosos-cadillacs",
       "name": "Los Fabulosos Cadillacs",
-      "tags": [],
+      "tags": [
+        "lfc",
+        "ska",
+        "rock nacional"
+      ],
       "category": "musica",
       "categoryName": "Música",
       "colors": null,
@@ -3601,7 +4216,10 @@
     {
       "id": "scream",
       "name": "Scream",
-      "tags": [],
+      "tags": [
+        "ghostface",
+        "terror"
+      ],
       "category": "cine-series",
       "categoryName": "Cine y TV",
       "colors": null,
@@ -3618,7 +4236,11 @@
     {
       "id": "los-fabulosos-cadillacs-fabulosos-calavera",
       "name": "Los Fabulosos Cadillacs Fabulosos Calavera",
-      "tags": [],
+      "tags": [
+        "lfc",
+        "ska",
+        "rock nacional"
+      ],
       "category": "musica",
       "categoryName": "Música",
       "colors": null,
@@ -3635,7 +4257,12 @@
     {
       "id": "south-park",
       "name": "South Park",
-      "tags": [],
+      "tags": [
+        "cartman",
+        "kenny",
+        "kyle",
+        "stan"
+      ],
       "category": "cine-series",
       "categoryName": "Cine y TV",
       "colors": null,
@@ -3652,7 +4279,9 @@
     {
       "id": "marilyn-manson",
       "name": "Marilyn Manson",
-      "tags": [],
+      "tags": [
+        "metal industrial"
+      ],
       "category": "musica",
       "categoryName": "Música",
       "colors": null,
@@ -3669,7 +4298,9 @@
     {
       "id": "star-wars",
       "name": "Star Wars",
-      "tags": [],
+      "tags": [
+        "guerra de las galaxias"
+      ],
       "category": "cine-series",
       "categoryName": "Cine y TV",
       "colors": null,
@@ -3686,7 +4317,9 @@
     {
       "id": "metallica-master-of-puppets",
       "name": "Metallica Master Of Puppets",
-      "tags": [],
+      "tags": [
+        "thrash metal"
+      ],
       "category": "musica",
       "categoryName": "Música",
       "colors": null,
@@ -3703,7 +4336,10 @@
     {
       "id": "star-wars-darth-vader",
       "name": "Star Wars Darth Vader",
-      "tags": [],
+      "tags": [
+        "guerra de las galaxias",
+        "sith"
+      ],
       "category": "cine-series",
       "categoryName": "Cine y TV",
       "colors": null,
@@ -3720,7 +4356,10 @@
     {
       "id": "metallica-of-wolf-and-man",
       "name": "Metallica Of Wolf And Man",
-      "tags": [],
+      "tags": [
+        "thrash metal",
+        "lobo"
+      ],
       "category": "musica",
       "categoryName": "Música",
       "colors": null,
@@ -3737,7 +4376,10 @@
     {
       "id": "star-wars-halcon-milenario",
       "name": "Star Wars Halcon Milenario",
-      "tags": [],
+      "tags": [
+        "guerra de las galaxias",
+        "millennium falcon"
+      ],
       "category": "cine-series",
       "categoryName": "Cine y TV",
       "colors": null,
@@ -3754,7 +4396,10 @@
     {
       "id": "michael-jackson",
       "name": "Michael Jackson",
-      "tags": [],
+      "tags": [
+        "pop",
+        "rey del pop"
+      ],
       "category": "musica",
       "categoryName": "Música",
       "colors": null,
@@ -3771,7 +4416,11 @@
     {
       "id": "stranger-things",
       "name": "Stranger Things",
-      "tags": [],
+      "tags": [
+        "netflix",
+        "once",
+        "eleven"
+      ],
       "category": "cine-series",
       "categoryName": "Cine y TV",
       "colors": null,
@@ -3788,7 +4437,10 @@
     {
       "id": "michael-jackson-smooth-criminal",
       "name": "Michael Jackson Smooth Criminal",
-      "tags": [],
+      "tags": [
+        "pop",
+        "rey del pop"
+      ],
       "category": "musica",
       "categoryName": "Música",
       "colors": null,
@@ -3805,7 +4457,10 @@
     {
       "id": "street-sharks",
       "name": "Street Sharks",
-      "tags": [],
+      "tags": [
+        "tiburones",
+        "90s"
+      ],
       "category": "cine-series",
       "categoryName": "Cine y TV",
       "colors": null,
@@ -3822,7 +4477,10 @@
     {
       "id": "millencolin",
       "name": "Millencolin",
-      "tags": [],
+      "tags": [
+        "punk",
+        "skate punk"
+      ],
       "category": "musica",
       "categoryName": "Música",
       "colors": null,
@@ -3839,7 +4497,10 @@
     {
       "id": "t800-terminator",
       "name": "T800 Terminator",
-      "tags": [],
+      "tags": [
+        "schwarzenegger",
+        "ciencia ficcion"
+      ],
       "category": "cine-series",
       "categoryName": "Cine y TV",
       "colors": null,
@@ -3856,7 +4517,10 @@
     {
       "id": "millencolin-life-on-a-plate",
       "name": "Millencolin Life On A Plate",
-      "tags": [],
+      "tags": [
+        "punk",
+        "skate punk"
+      ],
       "category": "musica",
       "categoryName": "Música",
       "colors": null,
@@ -3873,7 +4537,11 @@
     {
       "id": "taxi-driver",
       "name": "Taxi Driver",
-      "tags": [],
+      "tags": [
+        "travis bickle",
+        "de niro",
+        "scorsese"
+      ],
       "category": "cine-series",
       "categoryName": "Cine y TV",
       "colors": {
@@ -3903,7 +4571,10 @@
     {
       "id": "nine-inch-nails",
       "name": "Nine Inch Nails",
-      "tags": [],
+      "tags": [
+        "nin",
+        "metal industrial"
+      ],
       "category": "musica",
       "categoryName": "Música",
       "colors": null,
@@ -3920,7 +4591,10 @@
     {
       "id": "the-amazing-spiderman",
       "name": "The Amazing Spiderman",
-      "tags": [],
+      "tags": [
+        "hombre araña",
+        "marvel"
+      ],
       "category": "cine-series",
       "categoryName": "Cine y TV",
       "colors": null,
@@ -3937,7 +4611,10 @@
     {
       "id": "nirvana",
       "name": "Nirvana",
-      "tags": [],
+      "tags": [
+        "grunge",
+        "kurt cobain"
+      ],
       "category": "musica",
       "categoryName": "Música",
       "colors": null,
@@ -3954,7 +4631,10 @@
     {
       "id": "the-crow",
       "name": "The Crow",
-      "tags": [],
+      "tags": [
+        "el cuervo",
+        "brandon lee"
+      ],
       "category": "cine-series",
       "categoryName": "Cine y TV",
       "colors": null,
@@ -3971,7 +4651,10 @@
     {
       "id": "pantera",
       "name": "Pantera",
-      "tags": [],
+      "tags": [
+        "metal",
+        "groove metal"
+      ],
       "category": "musica",
       "categoryName": "Música",
       "colors": null,
@@ -3988,7 +4671,10 @@
     {
       "id": "the-mask",
       "name": "The Mask",
-      "tags": [],
+      "tags": [
+        "la mascara",
+        "jim carrey"
+      ],
       "category": "cine-series",
       "categoryName": "Cine y TV",
       "colors": null,
@@ -4005,7 +4691,10 @@
     {
       "id": "pearl-jam-do-the-evolution",
       "name": "Pearl Jam Do The Evolution",
-      "tags": [],
+      "tags": [
+        "grunge",
+        "rock"
+      ],
       "category": "musica",
       "categoryName": "Música",
       "colors": null,
@@ -4022,7 +4711,10 @@
     {
       "id": "the-warriors",
       "name": "The Warriors",
-      "tags": [],
+      "tags": [
+        "los guerreros",
+        "pandillas"
+      ],
       "category": "cine-series",
       "categoryName": "Cine y TV",
       "colors": null,
@@ -4039,7 +4731,11 @@
     {
       "id": "pity-lealtad",
       "name": "Pity Lealtad",
-      "tags": [],
+      "tags": [
+        "pity alvarez",
+        "viejas locas",
+        "intoxicados"
+      ],
       "category": "musica",
       "categoryName": "Música",
       "colors": null,
@@ -4056,7 +4752,10 @@
     {
       "id": "tomy-y-daly-los-simpsons",
       "name": "Tomy Y Daly Los Simpsons",
-      "tags": [],
+      "tags": [
+        "itchy and scratchy",
+        "simpsons"
+      ],
       "category": "cine-series",
       "categoryName": "Cine y TV",
       "colors": null,
@@ -4073,7 +4772,9 @@
     {
       "id": "primus",
       "name": "Primus",
-      "tags": [],
+      "tags": [
+        "rock alternativo"
+      ],
       "category": "musica",
       "categoryName": "Música",
       "colors": null,
@@ -4090,7 +4791,11 @@
     {
       "id": "volver-al-futuro",
       "name": "Volver Al Futuro",
-      "tags": [],
+      "tags": [
+        "back to the future",
+        "marty",
+        "delorean"
+      ],
       "category": "cine-series",
       "categoryName": "Cine y TV",
       "colors": {
@@ -4120,7 +4825,10 @@
     {
       "id": "puscifer",
       "name": "Puscifer",
-      "tags": [],
+      "tags": [
+        "rock",
+        "maynard"
+      ],
       "category": "musica",
       "categoryName": "Música",
       "colors": {
@@ -4150,7 +4858,10 @@
     {
       "id": "rage-against-the-machine",
       "name": "Rage Against The Machine",
-      "tags": [],
+      "tags": [
+        "ratm",
+        "rap metal"
+      ],
       "category": "musica",
       "categoryName": "Música",
       "colors": null,
@@ -4167,7 +4878,9 @@
     {
       "id": "ramones",
       "name": "Ramones",
-      "tags": [],
+      "tags": [
+        "punk"
+      ],
       "category": "musica",
       "categoryName": "Música",
       "colors": {
@@ -4197,7 +4910,10 @@
     {
       "id": "rob-zombie",
       "name": "Rob Zombie",
-      "tags": [],
+      "tags": [
+        "metal industrial",
+        "white zombie"
+      ],
       "category": "musica",
       "categoryName": "Música",
       "colors": {
@@ -4227,7 +4943,10 @@
     {
       "id": "sepultura",
       "name": "Sepultura",
-      "tags": [],
+      "tags": [
+        "thrash metal",
+        "brasil"
+      ],
       "category": "musica",
       "categoryName": "Música",
       "colors": null,
@@ -4244,7 +4963,10 @@
     {
       "id": "slipknot",
       "name": "Slipknot",
-      "tags": [],
+      "tags": [
+        "nu metal",
+        "metal"
+      ],
       "category": "musica",
       "categoryName": "Música",
       "colors": null,
@@ -4261,7 +4983,10 @@
     {
       "id": "slipknot-eneagrama",
       "name": "Slipknot Eneagrama",
-      "tags": [],
+      "tags": [
+        "nu metal",
+        "metal"
+      ],
       "category": "musica",
       "categoryName": "Música",
       "colors": null,
@@ -4278,7 +5003,10 @@
     {
       "id": "snoop-dogg",
       "name": "Snoop Dogg",
-      "tags": [],
+      "tags": [
+        "rap",
+        "hip hop"
+      ],
       "category": "musica",
       "categoryName": "Música",
       "colors": null,
@@ -4295,7 +5023,9 @@
     {
       "id": "soja",
       "name": "Soja",
-      "tags": [],
+      "tags": [
+        "reggae"
+      ],
       "category": "musica",
       "categoryName": "Música",
       "colors": null,
@@ -4312,7 +5042,10 @@
     {
       "id": "soulfly",
       "name": "Soulfly",
-      "tags": [],
+      "tags": [
+        "metal",
+        "max cavalera"
+      ],
       "category": "musica",
       "categoryName": "Música",
       "colors": null,
@@ -4329,7 +5062,10 @@
     {
       "id": "soundgarden",
       "name": "Soundgarden",
-      "tags": [],
+      "tags": [
+        "grunge",
+        "chris cornell"
+      ],
       "category": "musica",
       "categoryName": "Música",
       "colors": {
@@ -4359,7 +5095,10 @@
     {
       "id": "spinetta",
       "name": "Spinetta",
-      "tags": [],
+      "tags": [
+        "el flaco",
+        "rock nacional"
+      ],
       "category": "musica",
       "categoryName": "Música",
       "colors": null,
@@ -4376,7 +5115,9 @@
     {
       "id": "steel-pulse",
       "name": "Steel Pulse",
-      "tags": [],
+      "tags": [
+        "reggae"
+      ],
       "category": "musica",
       "categoryName": "Música",
       "colors": null,
@@ -4393,7 +5134,10 @@
     {
       "id": "sublime",
       "name": "Sublime",
-      "tags": [],
+      "tags": [
+        "ska",
+        "reggae punk"
+      ],
       "category": "musica",
       "categoryName": "Música",
       "colors": null,
@@ -4410,7 +5154,10 @@
     {
       "id": "sublime-botella",
       "name": "Sublime Botella",
-      "tags": [],
+      "tags": [
+        "ska",
+        "reggae punk"
+      ],
       "category": "musica",
       "categoryName": "Música",
       "colors": null,
@@ -4427,7 +5174,10 @@
     {
       "id": "sumo",
       "name": "Sumo",
-      "tags": [],
+      "tags": [
+        "luca prodan",
+        "rock nacional"
+      ],
       "category": "musica",
       "categoryName": "Música",
       "colors": null,
@@ -4444,7 +5194,11 @@
     {
       "id": "the-beatles",
       "name": "The Beatles",
-      "tags": [],
+      "tags": [
+        "rock",
+        "lennon",
+        "mccartney"
+      ],
       "category": "musica",
       "categoryName": "Música",
       "colors": null,
@@ -4461,7 +5215,10 @@
     {
       "id": "the-casualties",
       "name": "The Casualties",
-      "tags": [],
+      "tags": [
+        "punk",
+        "street punk"
+      ],
       "category": "musica",
       "categoryName": "Música",
       "colors": null,
@@ -4478,7 +5235,10 @@
     {
       "id": "the-offspring",
       "name": "The Offspring",
-      "tags": [],
+      "tags": [
+        "punk",
+        "punk rock"
+      ],
       "category": "musica",
       "categoryName": "Música",
       "colors": null,
@@ -4495,7 +5255,10 @@
     {
       "id": "tool",
       "name": "Tool",
-      "tags": [],
+      "tags": [
+        "metal progresivo",
+        "maynard"
+      ],
       "category": "musica",
       "categoryName": "Música",
       "colors": {
@@ -4525,7 +5288,10 @@
     {
       "id": "tyk",
       "name": "Tyk",
-      "tags": [],
+      "tags": [
+        "rap",
+        "hip hop"
+      ],
       "category": "musica",
       "categoryName": "Música",
       "colors": null,
@@ -4542,7 +5308,11 @@
     {
       "id": "wu-tang",
       "name": "Wu Tang",
-      "tags": [],
+      "tags": [
+        "wu tang clan",
+        "rap",
+        "hip hop"
+      ],
       "category": "musica",
       "categoryName": "Música",
       "colors": null,
@@ -4559,7 +5329,11 @@
     {
       "id": "wu-tang-city",
       "name": "Wu Tang City",
-      "tags": [],
+      "tags": [
+        "wu tang clan",
+        "rap",
+        "hip hop"
+      ],
       "category": "musica",
       "categoryName": "Música",
       "colors": null,
@@ -4576,7 +5350,11 @@
     {
       "id": "wu-tang-tiger-style",
       "name": "Wu Tang Tiger Style",
-      "tags": [],
+      "tags": [
+        "wu tang clan",
+        "rap",
+        "hip hop"
+      ],
       "category": "musica",
       "categoryName": "Música",
       "colors": null,
