@@ -369,9 +369,10 @@ JSON por producto:
   - `defaultColor: "negro" | null`.
   - Campos top-level (`modelo`, `remera`, `ogImage`, `extras`) = espejo del default. Todo el código legacy sigue funcionando sin tocarse.
 
-Script 3 (`3 Finalizar_Mockups_KRAKOA.jsx`):
-  - Pregunta el color (ventana con botones + "Otro..."). Normaliza a slug.
-  - Subcarpeta por color en local (`carpetaOriginal/<color>/`) y en `catalogo/<cat>/<modelo>/<color>/`.
+Script 3 (`3_KRAKOA_Mockups.jsx`):
+  - Lee el color de `color.txt` (editable en la ventana) y lo normaliza a slug.
+  - Subcarpeta por color en local y en `catalogo/<cat>/<modelo>/<color>/`.
+  - Reconoce un modelo existente ignorando sus tags, así los colores quedan en la misma carpeta.
   - "Ya existe" se verifica sobre la carpeta del color (no la del modelo).
 
 Web:
@@ -985,35 +986,15 @@ Se agregó `*.BACKUP` al `.gitignore` para que futuros backups no se commiteen p
 Lección: **` :global()` solo aplica dentro de `<style>` de `.astro`**. En un `.css` importado, NUNCA usar `:global()`. Esta regla nueva reemplaza/complementa la regla histórica de §5 que decía "ante la duda, :global()" — eso sigue siendo válido DENTRO de `.astro`, pero no en `.css`.
 Pendiente para sesión futura: **Fase B — extraer el JS** de `index.astro` a `src/scripts/main.js`. Complejidad conocida: el `<script>` grande usa `define:vars={{ base, PROMO_DATA: promo }}`, así que hay que resolver cómo pasar `base` y `PROMO_DATA` al script externo (probablemente un `<script is:inline>` chico que setea `window.__KRAKOA = { base, promo }`, o similar).
 
-
+S39 — Optimización del flujo de modelo nuevo y tags en todo el catálogo
+Scripts 1 y 2 unidos en `1_KRAKOA_Preparar_y_Finalizar.jsx`, con pausa (Transformación libre + Enter) para revisar el semitono. Genera además `color.txt` y `prompts.txt`. Script 3 nuevo (`3_KRAKOA_Mockups.jsx`): deduce categoría y nombre, una sola ventana, pide tags y genera `publicacion.txt` en la carpeta del color. Tags aplicados a todo el catálogo con PowerShell. Nota: ExtendScript (Photoshop) no tiene `String.normalize`.
+Descartado: que el script cargue o encuadre los mockups (se hace a mano), reducir el tamaño en Upscayl, limpiar el molde automáticamente, mensaje de commit automático. Los precios del texto de Marketplace (2 por $45.000) quedan así a propósito.
+Pendiente: probar un segundo color en un modelo existente; respaldo de la carpeta KRAKOA (casi 20 GB).
 
 §12 — Flujo de trabajo de un modelo nuevo
-Documentado en S34 tras una confusión inicial. Este es el flujo real que usa el usuario para producir un modelo.
-
-1. Edición de la ilustración (Photoshop)
-   - Abrir ilustración (Pinterest, internet, etc.).
-   - Editar, borrar, resaltar, combinar capas.
-   - Correr script 1 y 2: dimensiones, renombrar capa, efecto semitono.
-     Generan un JPG (con fondo del color de tela que elige el usuario) + un PNG (para imprimir el DTF).
-   - Los scripts preguntan el color de tela.
-
-2. Mockups (Google Flow)
-   - Subir el JPG a Google Flow.
-   - Pedir mockup de remera sobre mesa de madera, con el diseño.
-   - Pedir mockup con modelo luciéndola.
-   - Si hay más de un color, repetir el paso con los JPG de cada color.
-
-3. Ensamblado + exportación (Photoshop + script 3)
-   - Abrir "_molde post instagram.psd" (con grupo CATEGORIAS + "Capa 1" que sirve de imán).
-   - Arrastrar los mockups (mesa + modelo) al PSD.
-   - Correr "3 Finalizar_Mockups_KRAKOA.jsx":
-     - Pregunta modelo, categoría, nombre de carpeta, color (lista + "Otro..."), carpeta original del color.
-     - Exporta remera.jpg y modelo.jpg (con logo aplicado) a `carpetaOriginal/<color>/`.
-     - Copia las tablas de talles.
-     - Crea `catalogo/<cat>/<modelo>/<color>/` y copia los mockups.
-
-4. Publicar
-   - Correr ACTUALIZAR WEB.bat.
-   - Si es un producto nuevo con 2+ colores sin meta.json, el script pregunta el color default (agrupado al principio).
-   - Si es un producto nuevo con 1 solo color, el meta.json se crea automáticamente con ese color.
-   - El .bat hace el resto (imágenes, build, commit, push).
+1. Buscar la imagen y mejorar la resolución en Upscayl (cerca de 10.000 px). Editar en Photoshop si hace falta.
+2. Correr `1_KRAKOA_Preparar_y_Finalizar.jsx`: elegir la carpeta del modelo, elegir el color a eliminar en la acción DTFMEXICO, revisar el semitono, Enter, confirmar y elegir B o N. Genera `1.psd`, `1.png` (impresión DTF), `1.jpg` (mockups), `color.txt` y `prompts.txt`. Cerrar `1.psd` sin guardar.
+3. En Google Flow (siempre el mismo chat), subir `1.jpg` y pegar los prompts de `prompts.txt`, completando la línea de contexto. Guardar las dos imágenes en la carpeta del modelo.
+4. Abrir el molde de Instagram, arrastrar las dos imágenes sobre la capa vacía y encuadrarlas a mano. Correr `3_KRAKOA_Mockups.jsx`: elegir la carpeta del modelo, confirmar la ventana y escribir los tags. Deja `remera.jpg`, `modelo.jpg`, tablas y `publicacion.txt` en la carpeta del color, y copia los mockups al catálogo web.
+5. Publicar en Facebook Marketplace (tags desde `publicacion.txt`).
+6. Correr `ACTUALIZAR WEB.bat` (se puede juntar varios modelos) y escribir la descripción del cambio.

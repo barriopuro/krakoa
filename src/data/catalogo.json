@@ -2893,24 +2893,36 @@
       "extras": []
     },
     {
-      "id": "it",
-      "name": "It",
+      "id": "hey-arnold",
+      "name": "Hey Arnold",
       "tags": [
-        "pennywise",
-        "payaso",
-        "terror"
+        "serie",
+        "nickelodeon"
       ],
       "category": "cine-series",
       "categoryName": "Cine y TV",
-      "colors": null,
-      "defaultColor": null,
-      "modelo": "/catalogo/cine-series/it/modelo.webp",
-      "modelo400": "/catalogo/cine-series/it/modelo-400.webp",
-      "modelo600": "/catalogo/cine-series/it/modelo-600.webp",
-      "remera": "/catalogo/cine-series/it/remera.webp",
-      "remera400": "/catalogo/cine-series/it/remera-400.webp",
-      "remera600": "/catalogo/cine-series/it/remera-600.webp",
-      "ogImage": "/catalogo/cine-series/it/remera-og.jpg",
+      "colors": {
+        "negro": {
+          "name": "Negro",
+          "hex": "#0a0a0a",
+          "modelo": "/catalogo/cine-series/hey-arnold/negro/modelo.webp",
+          "modelo400": "/catalogo/cine-series/hey-arnold/negro/modelo-400.webp",
+          "modelo600": "/catalogo/cine-series/hey-arnold/negro/modelo-600.webp",
+          "remera": "/catalogo/cine-series/hey-arnold/negro/remera.webp",
+          "remera400": "/catalogo/cine-series/hey-arnold/negro/remera-400.webp",
+          "remera600": "/catalogo/cine-series/hey-arnold/negro/remera-600.webp",
+          "ogImage": "/catalogo/cine-series/hey-arnold/negro/remera-og.jpg",
+          "extras": []
+        }
+      },
+      "defaultColor": "negro",
+      "modelo": "/catalogo/cine-series/hey-arnold/negro/modelo.webp",
+      "modelo400": "/catalogo/cine-series/hey-arnold/negro/modelo-400.webp",
+      "modelo600": "/catalogo/cine-series/hey-arnold/negro/modelo-600.webp",
+      "remera": "/catalogo/cine-series/hey-arnold/negro/remera.webp",
+      "remera400": "/catalogo/cine-series/hey-arnold/negro/remera-400.webp",
+      "remera600": "/catalogo/cine-series/hey-arnold/negro/remera-600.webp",
+      "ogImage": "/catalogo/cine-series/hey-arnold/negro/remera-og.jpg",
       "extras": []
     },
     {
@@ -2996,24 +3008,24 @@
       "extras": []
     },
     {
-      "id": "joker-batman-dark-knight",
-      "name": "Joker Batman Dark Knight",
+      "id": "it",
+      "name": "It",
       "tags": [
-        "guason",
-        "heath ledger",
-        "caballero de la noche"
+        "pennywise",
+        "payaso",
+        "terror"
       ],
       "category": "cine-series",
       "categoryName": "Cine y TV",
       "colors": null,
       "defaultColor": null,
-      "modelo": "/catalogo/cine-series/joker-batman-dark-knight/modelo.webp",
-      "modelo400": "/catalogo/cine-series/joker-batman-dark-knight/modelo-400.webp",
-      "modelo600": "/catalogo/cine-series/joker-batman-dark-knight/modelo-600.webp",
-      "remera": "/catalogo/cine-series/joker-batman-dark-knight/remera.webp",
-      "remera400": "/catalogo/cine-series/joker-batman-dark-knight/remera-400.webp",
-      "remera600": "/catalogo/cine-series/joker-batman-dark-knight/remera-600.webp",
-      "ogImage": "/catalogo/cine-series/joker-batman-dark-knight/remera-og.jpg",
+      "modelo": "/catalogo/cine-series/it/modelo.webp",
+      "modelo400": "/catalogo/cine-series/it/modelo-400.webp",
+      "modelo600": "/catalogo/cine-series/it/modelo-600.webp",
+      "remera": "/catalogo/cine-series/it/remera.webp",
+      "remera400": "/catalogo/cine-series/it/remera-400.webp",
+      "remera600": "/catalogo/cine-series/it/remera-600.webp",
+      "ogImage": "/catalogo/cine-series/it/remera-og.jpg",
       "extras": []
     },
     {
@@ -3078,24 +3090,24 @@
       "extras": []
     },
     {
-      "id": "karate-kid",
-      "name": "Karate Kid",
+      "id": "joker-batman-dark-knight",
+      "name": "Joker Batman Dark Knight",
       "tags": [
-        "miyagi",
-        "daniel larusso",
-        "cobra kai"
+        "guason",
+        "heath ledger",
+        "caballero de la noche"
       ],
       "category": "cine-series",
       "categoryName": "Cine y TV",
       "colors": null,
       "defaultColor": null,
-      "modelo": "/catalogo/cine-series/karate-kid/modelo.webp",
-      "modelo400": "/catalogo/cine-series/karate-kid/modelo-400.webp",
-      "modelo600": "/catalogo/cine-series/karate-kid/modelo-600.webp",
-      "remera": "/catalogo/cine-series/karate-kid/remera.webp",
-      "remera400": "/catalogo/cine-series/karate-kid/remera-400.webp",
-      "remera600": "/catalogo/cine-series/karate-kid/remera-600.webp",
-      "ogImage": "/catalogo/cine-series/karate-kid/remera-og.jpg",
+      "modelo": "/catalogo/cine-series/joker-batman-dark-knight/modelo.webp",
+      "modelo400": "/catalogo/cine-series/joker-batman-dark-knight/modelo-400.webp",
+      "modelo600": "/catalogo/cine-series/joker-batman-dark-knight/modelo-600.webp",
+      "remera": "/catalogo/cine-series/joker-batman-dark-knight/remera.webp",
+      "remera400": "/catalogo/cine-series/joker-batman-dark-knight/remera-400.webp",
+      "remera600": "/catalogo/cine-series/joker-batman-dark-knight/remera-600.webp",
+      "ogImage": "/catalogo/cine-series/joker-batman-dark-knight/remera-og.jpg",
       "extras": []
     },
     {
@@ -3161,23 +3173,24 @@
       "extras": []
     },
     {
-      "id": "los-simpsons-mr-chispa",
-      "name": "Los Simpsons Mr Chispa",
+      "id": "karate-kid",
+      "name": "Karate Kid",
       "tags": [
-        "simpsons",
-        "homero"
+        "miyagi",
+        "daniel larusso",
+        "cobra kai"
       ],
       "category": "cine-series",
       "categoryName": "Cine y TV",
       "colors": null,
       "defaultColor": null,
-      "modelo": "/catalogo/cine-series/los-simpsons-mr-chispa/modelo.webp",
-      "modelo400": "/catalogo/cine-series/los-simpsons-mr-chispa/modelo-400.webp",
-      "modelo600": "/catalogo/cine-series/los-simpsons-mr-chispa/modelo-600.webp",
-      "remera": "/catalogo/cine-series/los-simpsons-mr-chispa/remera.webp",
-      "remera400": "/catalogo/cine-series/los-simpsons-mr-chispa/remera-400.webp",
-      "remera600": "/catalogo/cine-series/los-simpsons-mr-chispa/remera-600.webp",
-      "ogImage": "/catalogo/cine-series/los-simpsons-mr-chispa/remera-og.jpg",
+      "modelo": "/catalogo/cine-series/karate-kid/modelo.webp",
+      "modelo400": "/catalogo/cine-series/karate-kid/modelo-400.webp",
+      "modelo600": "/catalogo/cine-series/karate-kid/modelo-600.webp",
+      "remera": "/catalogo/cine-series/karate-kid/remera.webp",
+      "remera400": "/catalogo/cine-series/karate-kid/remera-400.webp",
+      "remera600": "/catalogo/cine-series/karate-kid/remera-600.webp",
+      "ogImage": "/catalogo/cine-series/karate-kid/remera-og.jpg",
       "extras": []
     },
     {
@@ -3257,23 +3270,37 @@
       "extras": []
     },
     {
-      "id": "mojo-jojo",
-      "name": "Mojo Jojo",
+      "id": "kill-bill",
+      "name": "Kill Bill",
       "tags": [
-        "chicas superpoderosas",
-        "cartoon network"
+        "pelicula",
+        "carradine",
+        "thurman"
       ],
       "category": "cine-series",
       "categoryName": "Cine y TV",
-      "colors": null,
-      "defaultColor": null,
-      "modelo": "/catalogo/cine-series/mojo-jojo/modelo.webp",
-      "modelo400": "/catalogo/cine-series/mojo-jojo/modelo-400.webp",
-      "modelo600": "/catalogo/cine-series/mojo-jojo/modelo-600.webp",
-      "remera": "/catalogo/cine-series/mojo-jojo/remera.webp",
-      "remera400": "/catalogo/cine-series/mojo-jojo/remera-400.webp",
-      "remera600": "/catalogo/cine-series/mojo-jojo/remera-600.webp",
-      "ogImage": "/catalogo/cine-series/mojo-jojo/remera-og.jpg",
+      "colors": {
+        "negro": {
+          "name": "Negro",
+          "hex": "#0a0a0a",
+          "modelo": "/catalogo/cine-series/kill-bill/negro/modelo.webp",
+          "modelo400": "/catalogo/cine-series/kill-bill/negro/modelo-400.webp",
+          "modelo600": "/catalogo/cine-series/kill-bill/negro/modelo-600.webp",
+          "remera": "/catalogo/cine-series/kill-bill/negro/remera.webp",
+          "remera400": "/catalogo/cine-series/kill-bill/negro/remera-400.webp",
+          "remera600": "/catalogo/cine-series/kill-bill/negro/remera-600.webp",
+          "ogImage": "/catalogo/cine-series/kill-bill/negro/remera-og.jpg",
+          "extras": []
+        }
+      },
+      "defaultColor": "negro",
+      "modelo": "/catalogo/cine-series/kill-bill/negro/modelo.webp",
+      "modelo400": "/catalogo/cine-series/kill-bill/negro/modelo-400.webp",
+      "modelo600": "/catalogo/cine-series/kill-bill/negro/modelo-600.webp",
+      "remera": "/catalogo/cine-series/kill-bill/negro/remera.webp",
+      "remera400": "/catalogo/cine-series/kill-bill/negro/remera-400.webp",
+      "remera600": "/catalogo/cine-series/kill-bill/negro/remera-600.webp",
+      "ogImage": "/catalogo/cine-series/kill-bill/negro/remera-og.jpg",
       "extras": []
     },
     {
@@ -3339,23 +3366,23 @@
       "extras": []
     },
     {
-      "id": "monstars-space-jam",
-      "name": "Monstars Space Jam",
+      "id": "los-simpsons-mr-chispa",
+      "name": "Los Simpsons Mr Chispa",
       "tags": [
-        "looney tunes",
-        "basquet"
+        "simpsons",
+        "homero"
       ],
       "category": "cine-series",
       "categoryName": "Cine y TV",
       "colors": null,
       "defaultColor": null,
-      "modelo": "/catalogo/cine-series/monstars-space-jam/modelo.webp",
-      "modelo400": "/catalogo/cine-series/monstars-space-jam/modelo-400.webp",
-      "modelo600": "/catalogo/cine-series/monstars-space-jam/modelo-600.webp",
-      "remera": "/catalogo/cine-series/monstars-space-jam/remera.webp",
-      "remera400": "/catalogo/cine-series/monstars-space-jam/remera-400.webp",
-      "remera600": "/catalogo/cine-series/monstars-space-jam/remera-600.webp",
-      "ogImage": "/catalogo/cine-series/monstars-space-jam/remera-og.jpg",
+      "modelo": "/catalogo/cine-series/los-simpsons-mr-chispa/modelo.webp",
+      "modelo400": "/catalogo/cine-series/los-simpsons-mr-chispa/modelo-400.webp",
+      "modelo600": "/catalogo/cine-series/los-simpsons-mr-chispa/modelo-600.webp",
+      "remera": "/catalogo/cine-series/los-simpsons-mr-chispa/remera.webp",
+      "remera400": "/catalogo/cine-series/los-simpsons-mr-chispa/remera-400.webp",
+      "remera600": "/catalogo/cine-series/los-simpsons-mr-chispa/remera-600.webp",
+      "ogImage": "/catalogo/cine-series/los-simpsons-mr-chispa/remera-og.jpg",
       "extras": []
     },
     {
@@ -3420,23 +3447,23 @@
       "extras": []
     },
     {
-      "id": "motoratones-de-marte",
-      "name": "Motoratones De Marte",
+      "id": "mojo-jojo",
+      "name": "Mojo Jojo",
       "tags": [
-        "biker mice from mars",
-        "90s"
+        "chicas superpoderosas",
+        "cartoon network"
       ],
       "category": "cine-series",
       "categoryName": "Cine y TV",
       "colors": null,
       "defaultColor": null,
-      "modelo": "/catalogo/cine-series/motoratones-de-marte/modelo.webp",
-      "modelo400": "/catalogo/cine-series/motoratones-de-marte/modelo-400.webp",
-      "modelo600": "/catalogo/cine-series/motoratones-de-marte/modelo-600.webp",
-      "remera": "/catalogo/cine-series/motoratones-de-marte/remera.webp",
-      "remera400": "/catalogo/cine-series/motoratones-de-marte/remera-400.webp",
-      "remera600": "/catalogo/cine-series/motoratones-de-marte/remera-600.webp",
-      "ogImage": "/catalogo/cine-series/motoratones-de-marte/remera-og.jpg",
+      "modelo": "/catalogo/cine-series/mojo-jojo/modelo.webp",
+      "modelo400": "/catalogo/cine-series/mojo-jojo/modelo-400.webp",
+      "modelo600": "/catalogo/cine-series/mojo-jojo/modelo-600.webp",
+      "remera": "/catalogo/cine-series/mojo-jojo/remera.webp",
+      "remera400": "/catalogo/cine-series/mojo-jojo/remera-400.webp",
+      "remera600": "/catalogo/cine-series/mojo-jojo/remera-600.webp",
+      "ogImage": "/catalogo/cine-series/mojo-jojo/remera-og.jpg",
       "extras": []
     },
     {
@@ -3504,24 +3531,23 @@
       "extras": []
     },
     {
-      "id": "mumm-rah-thundercats",
-      "name": "Mumm Rah Thundercats",
+      "id": "monstars-space-jam",
+      "name": "Monstars Space Jam",
       "tags": [
-        "munra",
-        "felinos cosmicos",
-        "80s"
+        "looney tunes",
+        "basquet"
       ],
       "category": "cine-series",
       "categoryName": "Cine y TV",
       "colors": null,
       "defaultColor": null,
-      "modelo": "/catalogo/cine-series/mumm-rah-thundercats/modelo.webp",
-      "modelo400": "/catalogo/cine-series/mumm-rah-thundercats/modelo-400.webp",
-      "modelo600": "/catalogo/cine-series/mumm-rah-thundercats/modelo-600.webp",
-      "remera": "/catalogo/cine-series/mumm-rah-thundercats/remera.webp",
-      "remera400": "/catalogo/cine-series/mumm-rah-thundercats/remera-400.webp",
-      "remera600": "/catalogo/cine-series/mumm-rah-thundercats/remera-600.webp",
-      "ogImage": "/catalogo/cine-series/mumm-rah-thundercats/remera-og.jpg",
+      "modelo": "/catalogo/cine-series/monstars-space-jam/modelo.webp",
+      "modelo400": "/catalogo/cine-series/monstars-space-jam/modelo-400.webp",
+      "modelo600": "/catalogo/cine-series/monstars-space-jam/modelo-600.webp",
+      "remera": "/catalogo/cine-series/monstars-space-jam/remera.webp",
+      "remera400": "/catalogo/cine-series/monstars-space-jam/remera-400.webp",
+      "remera600": "/catalogo/cine-series/monstars-space-jam/remera-600.webp",
+      "ogImage": "/catalogo/cine-series/monstars-space-jam/remera-og.jpg",
       "extras": []
     },
     {
@@ -3588,35 +3614,23 @@
       "extras": []
     },
     {
-      "id": "peaky-blinders",
-      "name": "Peaky Blinders",
+      "id": "motoratones-de-marte",
+      "name": "Motoratones De Marte",
       "tags": [
-        "tommy shelby"
+        "biker mice from mars",
+        "90s"
       ],
       "category": "cine-series",
       "categoryName": "Cine y TV",
-      "colors": {
-        "negro": {
-          "name": "Negro",
-          "hex": "#0a0a0a",
-          "modelo": "/catalogo/cine-series/peaky-blinders/negro/modelo.webp",
-          "modelo400": "/catalogo/cine-series/peaky-blinders/negro/modelo-400.webp",
-          "modelo600": "/catalogo/cine-series/peaky-blinders/negro/modelo-600.webp",
-          "remera": "/catalogo/cine-series/peaky-blinders/negro/remera.webp",
-          "remera400": "/catalogo/cine-series/peaky-blinders/negro/remera-400.webp",
-          "remera600": "/catalogo/cine-series/peaky-blinders/negro/remera-600.webp",
-          "ogImage": "/catalogo/cine-series/peaky-blinders/negro/remera-og.jpg",
-          "extras": []
-        }
-      },
-      "defaultColor": "negro",
-      "modelo": "/catalogo/cine-series/peaky-blinders/negro/modelo.webp",
-      "modelo400": "/catalogo/cine-series/peaky-blinders/negro/modelo-400.webp",
-      "modelo600": "/catalogo/cine-series/peaky-blinders/negro/modelo-600.webp",
-      "remera": "/catalogo/cine-series/peaky-blinders/negro/remera.webp",
-      "remera400": "/catalogo/cine-series/peaky-blinders/negro/remera-400.webp",
-      "remera600": "/catalogo/cine-series/peaky-blinders/negro/remera-600.webp",
-      "ogImage": "/catalogo/cine-series/peaky-blinders/negro/remera-og.jpg",
+      "colors": null,
+      "defaultColor": null,
+      "modelo": "/catalogo/cine-series/motoratones-de-marte/modelo.webp",
+      "modelo400": "/catalogo/cine-series/motoratones-de-marte/modelo-400.webp",
+      "modelo600": "/catalogo/cine-series/motoratones-de-marte/modelo-600.webp",
+      "remera": "/catalogo/cine-series/motoratones-de-marte/remera.webp",
+      "remera400": "/catalogo/cine-series/motoratones-de-marte/remera-400.webp",
+      "remera600": "/catalogo/cine-series/motoratones-de-marte/remera-600.webp",
+      "ogImage": "/catalogo/cine-series/motoratones-de-marte/remera-og.jpg",
       "extras": []
     },
     {
@@ -3683,23 +3697,24 @@
       "extras": []
     },
     {
-      "id": "pinky-y-cerebro",
-      "name": "Pinky Y Cerebro",
+      "id": "mumm-rah-thundercats",
+      "name": "Mumm Rah Thundercats",
       "tags": [
-        "pinky and the brain",
-        "warner"
+        "munra",
+        "felinos cosmicos",
+        "80s"
       ],
       "category": "cine-series",
       "categoryName": "Cine y TV",
       "colors": null,
       "defaultColor": null,
-      "modelo": "/catalogo/cine-series/pinky-y-cerebro/modelo.webp",
-      "modelo400": "/catalogo/cine-series/pinky-y-cerebro/modelo-400.webp",
-      "modelo600": "/catalogo/cine-series/pinky-y-cerebro/modelo-600.webp",
-      "remera": "/catalogo/cine-series/pinky-y-cerebro/remera.webp",
-      "remera400": "/catalogo/cine-series/pinky-y-cerebro/remera-400.webp",
-      "remera600": "/catalogo/cine-series/pinky-y-cerebro/remera-600.webp",
-      "ogImage": "/catalogo/cine-series/pinky-y-cerebro/remera-og.jpg",
+      "modelo": "/catalogo/cine-series/mumm-rah-thundercats/modelo.webp",
+      "modelo400": "/catalogo/cine-series/mumm-rah-thundercats/modelo-400.webp",
+      "modelo600": "/catalogo/cine-series/mumm-rah-thundercats/modelo-600.webp",
+      "remera": "/catalogo/cine-series/mumm-rah-thundercats/remera.webp",
+      "remera400": "/catalogo/cine-series/mumm-rah-thundercats/remera-400.webp",
+      "remera600": "/catalogo/cine-series/mumm-rah-thundercats/remera-600.webp",
+      "ogImage": "/catalogo/cine-series/mumm-rah-thundercats/remera-og.jpg",
       "extras": []
     },
     {
@@ -3743,23 +3758,35 @@
       "extras": []
     },
     {
-      "id": "predator",
-      "name": "Predator",
+      "id": "peaky-blinders",
+      "name": "Peaky Blinders",
       "tags": [
-        "depredador",
-        "ciencia ficcion"
+        "tommy shelby"
       ],
       "category": "cine-series",
       "categoryName": "Cine y TV",
-      "colors": null,
-      "defaultColor": null,
-      "modelo": "/catalogo/cine-series/predator/modelo.webp",
-      "modelo400": "/catalogo/cine-series/predator/modelo-400.webp",
-      "modelo600": "/catalogo/cine-series/predator/modelo-600.webp",
-      "remera": "/catalogo/cine-series/predator/remera.webp",
-      "remera400": "/catalogo/cine-series/predator/remera-400.webp",
-      "remera600": "/catalogo/cine-series/predator/remera-600.webp",
-      "ogImage": "/catalogo/cine-series/predator/remera-og.jpg",
+      "colors": {
+        "negro": {
+          "name": "Negro",
+          "hex": "#0a0a0a",
+          "modelo": "/catalogo/cine-series/peaky-blinders/negro/modelo.webp",
+          "modelo400": "/catalogo/cine-series/peaky-blinders/negro/modelo-400.webp",
+          "modelo600": "/catalogo/cine-series/peaky-blinders/negro/modelo-600.webp",
+          "remera": "/catalogo/cine-series/peaky-blinders/negro/remera.webp",
+          "remera400": "/catalogo/cine-series/peaky-blinders/negro/remera-400.webp",
+          "remera600": "/catalogo/cine-series/peaky-blinders/negro/remera-600.webp",
+          "ogImage": "/catalogo/cine-series/peaky-blinders/negro/remera-og.jpg",
+          "extras": []
+        }
+      },
+      "defaultColor": "negro",
+      "modelo": "/catalogo/cine-series/peaky-blinders/negro/modelo.webp",
+      "modelo400": "/catalogo/cine-series/peaky-blinders/negro/modelo-400.webp",
+      "modelo600": "/catalogo/cine-series/peaky-blinders/negro/modelo-600.webp",
+      "remera": "/catalogo/cine-series/peaky-blinders/negro/remera.webp",
+      "remera400": "/catalogo/cine-series/peaky-blinders/negro/remera-400.webp",
+      "remera600": "/catalogo/cine-series/peaky-blinders/negro/remera-600.webp",
+      "ogImage": "/catalogo/cine-series/peaky-blinders/negro/remera-og.jpg",
       "extras": []
     },
     {
@@ -3803,23 +3830,23 @@
       "extras": []
     },
     {
-      "id": "pulp-fiction",
-      "name": "Pulp Fiction",
+      "id": "pinky-y-cerebro",
+      "name": "Pinky Y Cerebro",
       "tags": [
-        "tarantino",
-        "tiempos violentos"
+        "pinky and the brain",
+        "warner"
       ],
       "category": "cine-series",
       "categoryName": "Cine y TV",
       "colors": null,
       "defaultColor": null,
-      "modelo": "/catalogo/cine-series/pulp-fiction/modelo.webp",
-      "modelo400": "/catalogo/cine-series/pulp-fiction/modelo-400.webp",
-      "modelo600": "/catalogo/cine-series/pulp-fiction/modelo-600.webp",
-      "remera": "/catalogo/cine-series/pulp-fiction/remera.webp",
-      "remera400": "/catalogo/cine-series/pulp-fiction/remera-400.webp",
-      "remera600": "/catalogo/cine-series/pulp-fiction/remera-600.webp",
-      "ogImage": "/catalogo/cine-series/pulp-fiction/remera-og.jpg",
+      "modelo": "/catalogo/cine-series/pinky-y-cerebro/modelo.webp",
+      "modelo400": "/catalogo/cine-series/pinky-y-cerebro/modelo-400.webp",
+      "modelo600": "/catalogo/cine-series/pinky-y-cerebro/modelo-600.webp",
+      "remera": "/catalogo/cine-series/pinky-y-cerebro/remera.webp",
+      "remera400": "/catalogo/cine-series/pinky-y-cerebro/remera-400.webp",
+      "remera600": "/catalogo/cine-series/pinky-y-cerebro/remera-600.webp",
+      "ogImage": "/catalogo/cine-series/pinky-y-cerebro/remera-og.jpg",
       "extras": []
     },
     {
@@ -3863,23 +3890,23 @@
       "extras": []
     },
     {
-      "id": "quien-enga-a-roger-rabbit",
-      "name": "Quien Engañó A Roger Rabbit",
+      "id": "predator",
+      "name": "Predator",
       "tags": [
-        "roger rabbit",
-        "jessica"
+        "depredador",
+        "ciencia ficcion"
       ],
       "category": "cine-series",
       "categoryName": "Cine y TV",
       "colors": null,
       "defaultColor": null,
-      "modelo": "/catalogo/cine-series/quien-engañó-a-roger-rabbit/modelo.webp",
-      "modelo400": "/catalogo/cine-series/quien-engañó-a-roger-rabbit/modelo-400.webp",
-      "modelo600": "/catalogo/cine-series/quien-engañó-a-roger-rabbit/modelo-600.webp",
-      "remera": "/catalogo/cine-series/quien-engañó-a-roger-rabbit/remera.webp",
-      "remera400": "/catalogo/cine-series/quien-engañó-a-roger-rabbit/remera-400.webp",
-      "remera600": "/catalogo/cine-series/quien-engañó-a-roger-rabbit/remera-600.webp",
-      "ogImage": "/catalogo/cine-series/quien-engañó-a-roger-rabbit/remera-og.jpg",
+      "modelo": "/catalogo/cine-series/predator/modelo.webp",
+      "modelo400": "/catalogo/cine-series/predator/modelo-400.webp",
+      "modelo600": "/catalogo/cine-series/predator/modelo-600.webp",
+      "remera": "/catalogo/cine-series/predator/remera.webp",
+      "remera400": "/catalogo/cine-series/predator/remera-400.webp",
+      "remera600": "/catalogo/cine-series/predator/remera-600.webp",
+      "ogImage": "/catalogo/cine-series/predator/remera-og.jpg",
       "extras": []
     },
     {
@@ -3947,23 +3974,23 @@
       "extras": []
     },
     {
-      "id": "robocop",
-      "name": "Robocop",
+      "id": "pulp-fiction",
+      "name": "Pulp Fiction",
       "tags": [
-        "80s",
-        "ciencia ficcion"
+        "tarantino",
+        "tiempos violentos"
       ],
       "category": "cine-series",
       "categoryName": "Cine y TV",
       "colors": null,
       "defaultColor": null,
-      "modelo": "/catalogo/cine-series/robocop/modelo.webp",
-      "modelo400": "/catalogo/cine-series/robocop/modelo-400.webp",
-      "modelo600": "/catalogo/cine-series/robocop/modelo-600.webp",
-      "remera": "/catalogo/cine-series/robocop/remera.webp",
-      "remera400": "/catalogo/cine-series/robocop/remera-400.webp",
-      "remera600": "/catalogo/cine-series/robocop/remera-600.webp",
-      "ogImage": "/catalogo/cine-series/robocop/remera-og.jpg",
+      "modelo": "/catalogo/cine-series/pulp-fiction/modelo.webp",
+      "modelo400": "/catalogo/cine-series/pulp-fiction/modelo-400.webp",
+      "modelo600": "/catalogo/cine-series/pulp-fiction/modelo-600.webp",
+      "remera": "/catalogo/cine-series/pulp-fiction/remera.webp",
+      "remera400": "/catalogo/cine-series/pulp-fiction/remera-400.webp",
+      "remera600": "/catalogo/cine-series/pulp-fiction/remera-600.webp",
+      "ogImage": "/catalogo/cine-series/pulp-fiction/remera-og.jpg",
       "extras": []
     },
     {
@@ -4007,37 +4034,23 @@
       "extras": []
     },
     {
-      "id": "rocky",
-      "name": "Rocky",
+      "id": "quien-enga-a-roger-rabbit",
+      "name": "Quien Engañó A Roger Rabbit",
       "tags": [
-        "balboa",
-        "stallone",
-        "boxeo"
+        "roger rabbit",
+        "jessica"
       ],
       "category": "cine-series",
       "categoryName": "Cine y TV",
-      "colors": {
-        "negro": {
-          "name": "Negro",
-          "hex": "#0a0a0a",
-          "modelo": "/catalogo/cine-series/rocky/negro/modelo.webp",
-          "modelo400": "/catalogo/cine-series/rocky/negro/modelo-400.webp",
-          "modelo600": "/catalogo/cine-series/rocky/negro/modelo-600.webp",
-          "remera": "/catalogo/cine-series/rocky/negro/remera.webp",
-          "remera400": "/catalogo/cine-series/rocky/negro/remera-400.webp",
-          "remera600": "/catalogo/cine-series/rocky/negro/remera-600.webp",
-          "ogImage": "/catalogo/cine-series/rocky/negro/remera-og.jpg",
-          "extras": []
-        }
-      },
-      "defaultColor": "negro",
-      "modelo": "/catalogo/cine-series/rocky/negro/modelo.webp",
-      "modelo400": "/catalogo/cine-series/rocky/negro/modelo-400.webp",
-      "modelo600": "/catalogo/cine-series/rocky/negro/modelo-600.webp",
-      "remera": "/catalogo/cine-series/rocky/negro/remera.webp",
-      "remera400": "/catalogo/cine-series/rocky/negro/remera-400.webp",
-      "remera600": "/catalogo/cine-series/rocky/negro/remera-600.webp",
-      "ogImage": "/catalogo/cine-series/rocky/negro/remera-og.jpg",
+      "colors": null,
+      "defaultColor": null,
+      "modelo": "/catalogo/cine-series/quien-engañó-a-roger-rabbit/modelo.webp",
+      "modelo400": "/catalogo/cine-series/quien-engañó-a-roger-rabbit/modelo-400.webp",
+      "modelo600": "/catalogo/cine-series/quien-engañó-a-roger-rabbit/modelo-600.webp",
+      "remera": "/catalogo/cine-series/quien-engañó-a-roger-rabbit/remera.webp",
+      "remera400": "/catalogo/cine-series/quien-engañó-a-roger-rabbit/remera-400.webp",
+      "remera600": "/catalogo/cine-series/quien-engañó-a-roger-rabbit/remera-600.webp",
+      "ogImage": "/catalogo/cine-series/quien-engañó-a-roger-rabbit/remera-og.jpg",
       "extras": []
     },
     {
@@ -4094,23 +4107,23 @@
       ]
     },
     {
-      "id": "samurai-jack",
-      "name": "Samurai Jack",
+      "id": "robocop",
+      "name": "Robocop",
       "tags": [
-        "cartoon network",
-        "katana"
+        "80s",
+        "ciencia ficcion"
       ],
       "category": "cine-series",
       "categoryName": "Cine y TV",
       "colors": null,
       "defaultColor": null,
-      "modelo": "/catalogo/cine-series/samurai-jack/modelo.webp",
-      "modelo400": "/catalogo/cine-series/samurai-jack/modelo-400.webp",
-      "modelo600": "/catalogo/cine-series/samurai-jack/modelo-600.webp",
-      "remera": "/catalogo/cine-series/samurai-jack/remera.webp",
-      "remera400": "/catalogo/cine-series/samurai-jack/remera-400.webp",
-      "remera600": "/catalogo/cine-series/samurai-jack/remera-600.webp",
-      "ogImage": "/catalogo/cine-series/samurai-jack/remera-og.jpg",
+      "modelo": "/catalogo/cine-series/robocop/modelo.webp",
+      "modelo400": "/catalogo/cine-series/robocop/modelo-400.webp",
+      "modelo600": "/catalogo/cine-series/robocop/modelo-600.webp",
+      "remera": "/catalogo/cine-series/robocop/remera.webp",
+      "remera400": "/catalogo/cine-series/robocop/remera-400.webp",
+      "remera600": "/catalogo/cine-series/robocop/remera-600.webp",
+      "ogImage": "/catalogo/cine-series/robocop/remera-og.jpg",
       "extras": []
     },
     {
@@ -4133,24 +4146,37 @@
       "extras": []
     },
     {
-      "id": "scarface",
-      "name": "Scarface",
+      "id": "rocky",
+      "name": "Rocky",
       "tags": [
-        "caracortada",
-        "tony montana",
-        "al pacino"
+        "balboa",
+        "stallone",
+        "boxeo"
       ],
       "category": "cine-series",
       "categoryName": "Cine y TV",
-      "colors": null,
-      "defaultColor": null,
-      "modelo": "/catalogo/cine-series/scarface/modelo.webp",
-      "modelo400": "/catalogo/cine-series/scarface/modelo-400.webp",
-      "modelo600": "/catalogo/cine-series/scarface/modelo-600.webp",
-      "remera": "/catalogo/cine-series/scarface/remera.webp",
-      "remera400": "/catalogo/cine-series/scarface/remera-400.webp",
-      "remera600": "/catalogo/cine-series/scarface/remera-600.webp",
-      "ogImage": "/catalogo/cine-series/scarface/remera-og.jpg",
+      "colors": {
+        "negro": {
+          "name": "Negro",
+          "hex": "#0a0a0a",
+          "modelo": "/catalogo/cine-series/rocky/negro/modelo.webp",
+          "modelo400": "/catalogo/cine-series/rocky/negro/modelo-400.webp",
+          "modelo600": "/catalogo/cine-series/rocky/negro/modelo-600.webp",
+          "remera": "/catalogo/cine-series/rocky/negro/remera.webp",
+          "remera400": "/catalogo/cine-series/rocky/negro/remera-400.webp",
+          "remera600": "/catalogo/cine-series/rocky/negro/remera-600.webp",
+          "ogImage": "/catalogo/cine-series/rocky/negro/remera-og.jpg",
+          "extras": []
+        }
+      },
+      "defaultColor": "negro",
+      "modelo": "/catalogo/cine-series/rocky/negro/modelo.webp",
+      "modelo400": "/catalogo/cine-series/rocky/negro/modelo-400.webp",
+      "modelo600": "/catalogo/cine-series/rocky/negro/modelo-600.webp",
+      "remera": "/catalogo/cine-series/rocky/negro/remera.webp",
+      "remera400": "/catalogo/cine-series/rocky/negro/remera-400.webp",
+      "remera600": "/catalogo/cine-series/rocky/negro/remera-600.webp",
+      "ogImage": "/catalogo/cine-series/rocky/negro/remera-og.jpg",
       "extras": []
     },
     {
@@ -4173,23 +4199,23 @@
       "extras": []
     },
     {
-      "id": "scooby-doo",
-      "name": "Scooby Doo",
+      "id": "samurai-jack",
+      "name": "Samurai Jack",
       "tags": [
-        "shaggy",
-        "misterio"
+        "cartoon network",
+        "katana"
       ],
       "category": "cine-series",
       "categoryName": "Cine y TV",
       "colors": null,
       "defaultColor": null,
-      "modelo": "/catalogo/cine-series/scooby-doo/modelo.webp",
-      "modelo400": "/catalogo/cine-series/scooby-doo/modelo-400.webp",
-      "modelo600": "/catalogo/cine-series/scooby-doo/modelo-600.webp",
-      "remera": "/catalogo/cine-series/scooby-doo/remera.webp",
-      "remera400": "/catalogo/cine-series/scooby-doo/remera-400.webp",
-      "remera600": "/catalogo/cine-series/scooby-doo/remera-600.webp",
-      "ogImage": "/catalogo/cine-series/scooby-doo/remera-og.jpg",
+      "modelo": "/catalogo/cine-series/samurai-jack/modelo.webp",
+      "modelo400": "/catalogo/cine-series/samurai-jack/modelo-400.webp",
+      "modelo600": "/catalogo/cine-series/samurai-jack/modelo-600.webp",
+      "remera": "/catalogo/cine-series/samurai-jack/remera.webp",
+      "remera400": "/catalogo/cine-series/samurai-jack/remera-400.webp",
+      "remera600": "/catalogo/cine-series/samurai-jack/remera-600.webp",
+      "ogImage": "/catalogo/cine-series/samurai-jack/remera-og.jpg",
       "extras": []
     },
     {
@@ -4214,23 +4240,24 @@
       "extras": []
     },
     {
-      "id": "scream",
-      "name": "Scream",
+      "id": "scarface",
+      "name": "Scarface",
       "tags": [
-        "ghostface",
-        "terror"
+        "caracortada",
+        "tony montana",
+        "al pacino"
       ],
       "category": "cine-series",
       "categoryName": "Cine y TV",
       "colors": null,
       "defaultColor": null,
-      "modelo": "/catalogo/cine-series/scream/modelo.webp",
-      "modelo400": "/catalogo/cine-series/scream/modelo-400.webp",
-      "modelo600": "/catalogo/cine-series/scream/modelo-600.webp",
-      "remera": "/catalogo/cine-series/scream/remera.webp",
-      "remera400": "/catalogo/cine-series/scream/remera-400.webp",
-      "remera600": "/catalogo/cine-series/scream/remera-600.webp",
-      "ogImage": "/catalogo/cine-series/scream/remera-og.jpg",
+      "modelo": "/catalogo/cine-series/scarface/modelo.webp",
+      "modelo400": "/catalogo/cine-series/scarface/modelo-400.webp",
+      "modelo600": "/catalogo/cine-series/scarface/modelo-600.webp",
+      "remera": "/catalogo/cine-series/scarface/remera.webp",
+      "remera400": "/catalogo/cine-series/scarface/remera-400.webp",
+      "remera600": "/catalogo/cine-series/scarface/remera-600.webp",
+      "ogImage": "/catalogo/cine-series/scarface/remera-og.jpg",
       "extras": []
     },
     {
@@ -4252,6 +4279,84 @@
       "remera400": "/catalogo/musica/los-fabulosos-cadillacs-fabulosos-calavera/remera-400.webp",
       "remera600": "/catalogo/musica/los-fabulosos-cadillacs-fabulosos-calavera/remera-600.webp",
       "ogImage": "/catalogo/musica/los-fabulosos-cadillacs-fabulosos-calavera/remera-og.jpg",
+      "extras": []
+    },
+    {
+      "id": "scooby-doo",
+      "name": "Scooby Doo",
+      "tags": [
+        "shaggy",
+        "misterio"
+      ],
+      "category": "cine-series",
+      "categoryName": "Cine y TV",
+      "colors": null,
+      "defaultColor": null,
+      "modelo": "/catalogo/cine-series/scooby-doo/modelo.webp",
+      "modelo400": "/catalogo/cine-series/scooby-doo/modelo-400.webp",
+      "modelo600": "/catalogo/cine-series/scooby-doo/modelo-600.webp",
+      "remera": "/catalogo/cine-series/scooby-doo/remera.webp",
+      "remera400": "/catalogo/cine-series/scooby-doo/remera-400.webp",
+      "remera600": "/catalogo/cine-series/scooby-doo/remera-600.webp",
+      "ogImage": "/catalogo/cine-series/scooby-doo/remera-og.jpg",
+      "extras": []
+    },
+    {
+      "id": "marilyn-manson",
+      "name": "Marilyn Manson",
+      "tags": [
+        "metal industrial"
+      ],
+      "category": "musica",
+      "categoryName": "Música",
+      "colors": null,
+      "defaultColor": null,
+      "modelo": "/catalogo/musica/marilyn-manson/modelo.webp",
+      "modelo400": "/catalogo/musica/marilyn-manson/modelo-400.webp",
+      "modelo600": "/catalogo/musica/marilyn-manson/modelo-600.webp",
+      "remera": "/catalogo/musica/marilyn-manson/remera.webp",
+      "remera400": "/catalogo/musica/marilyn-manson/remera-400.webp",
+      "remera600": "/catalogo/musica/marilyn-manson/remera-600.webp",
+      "ogImage": "/catalogo/musica/marilyn-manson/remera-og.jpg",
+      "extras": []
+    },
+    {
+      "id": "scream",
+      "name": "Scream",
+      "tags": [
+        "ghostface",
+        "terror"
+      ],
+      "category": "cine-series",
+      "categoryName": "Cine y TV",
+      "colors": null,
+      "defaultColor": null,
+      "modelo": "/catalogo/cine-series/scream/modelo.webp",
+      "modelo400": "/catalogo/cine-series/scream/modelo-400.webp",
+      "modelo600": "/catalogo/cine-series/scream/modelo-600.webp",
+      "remera": "/catalogo/cine-series/scream/remera.webp",
+      "remera400": "/catalogo/cine-series/scream/remera-400.webp",
+      "remera600": "/catalogo/cine-series/scream/remera-600.webp",
+      "ogImage": "/catalogo/cine-series/scream/remera-og.jpg",
+      "extras": []
+    },
+    {
+      "id": "metallica-master-of-puppets",
+      "name": "Metallica Master Of Puppets",
+      "tags": [
+        "thrash metal"
+      ],
+      "category": "musica",
+      "categoryName": "Música",
+      "colors": null,
+      "defaultColor": null,
+      "modelo": "/catalogo/musica/metallica-master-of-puppets/modelo.webp",
+      "modelo400": "/catalogo/musica/metallica-master-of-puppets/modelo-400.webp",
+      "modelo600": "/catalogo/musica/metallica-master-of-puppets/modelo-600.webp",
+      "remera": "/catalogo/musica/metallica-master-of-puppets/remera.webp",
+      "remera400": "/catalogo/musica/metallica-master-of-puppets/remera-400.webp",
+      "remera600": "/catalogo/musica/metallica-master-of-puppets/remera-600.webp",
+      "ogImage": "/catalogo/musica/metallica-master-of-puppets/remera-og.jpg",
       "extras": []
     },
     {
@@ -4277,22 +4382,23 @@
       "extras": []
     },
     {
-      "id": "marilyn-manson",
-      "name": "Marilyn Manson",
+      "id": "metallica-of-wolf-and-man",
+      "name": "Metallica Of Wolf And Man",
       "tags": [
-        "metal industrial"
+        "thrash metal",
+        "lobo"
       ],
       "category": "musica",
       "categoryName": "Música",
       "colors": null,
       "defaultColor": null,
-      "modelo": "/catalogo/musica/marilyn-manson/modelo.webp",
-      "modelo400": "/catalogo/musica/marilyn-manson/modelo-400.webp",
-      "modelo600": "/catalogo/musica/marilyn-manson/modelo-600.webp",
-      "remera": "/catalogo/musica/marilyn-manson/remera.webp",
-      "remera400": "/catalogo/musica/marilyn-manson/remera-400.webp",
-      "remera600": "/catalogo/musica/marilyn-manson/remera-600.webp",
-      "ogImage": "/catalogo/musica/marilyn-manson/remera-og.jpg",
+      "modelo": "/catalogo/musica/metallica-of-wolf-and-man/modelo.webp",
+      "modelo400": "/catalogo/musica/metallica-of-wolf-and-man/modelo-400.webp",
+      "modelo600": "/catalogo/musica/metallica-of-wolf-and-man/modelo-600.webp",
+      "remera": "/catalogo/musica/metallica-of-wolf-and-man/remera.webp",
+      "remera400": "/catalogo/musica/metallica-of-wolf-and-man/remera-400.webp",
+      "remera600": "/catalogo/musica/metallica-of-wolf-and-man/remera-600.webp",
+      "ogImage": "/catalogo/musica/metallica-of-wolf-and-man/remera-og.jpg",
       "extras": []
     },
     {
@@ -4315,22 +4421,23 @@
       "extras": []
     },
     {
-      "id": "metallica-master-of-puppets",
-      "name": "Metallica Master Of Puppets",
+      "id": "michael-jackson",
+      "name": "Michael Jackson",
       "tags": [
-        "thrash metal"
+        "pop",
+        "rey del pop"
       ],
       "category": "musica",
       "categoryName": "Música",
       "colors": null,
       "defaultColor": null,
-      "modelo": "/catalogo/musica/metallica-master-of-puppets/modelo.webp",
-      "modelo400": "/catalogo/musica/metallica-master-of-puppets/modelo-400.webp",
-      "modelo600": "/catalogo/musica/metallica-master-of-puppets/modelo-600.webp",
-      "remera": "/catalogo/musica/metallica-master-of-puppets/remera.webp",
-      "remera400": "/catalogo/musica/metallica-master-of-puppets/remera-400.webp",
-      "remera600": "/catalogo/musica/metallica-master-of-puppets/remera-600.webp",
-      "ogImage": "/catalogo/musica/metallica-master-of-puppets/remera-og.jpg",
+      "modelo": "/catalogo/musica/michael-jackson/modelo.webp",
+      "modelo400": "/catalogo/musica/michael-jackson/modelo-400.webp",
+      "modelo600": "/catalogo/musica/michael-jackson/modelo-600.webp",
+      "remera": "/catalogo/musica/michael-jackson/remera.webp",
+      "remera400": "/catalogo/musica/michael-jackson/remera-400.webp",
+      "remera600": "/catalogo/musica/michael-jackson/remera-600.webp",
+      "ogImage": "/catalogo/musica/michael-jackson/remera-og.jpg",
       "extras": []
     },
     {
@@ -4354,23 +4461,23 @@
       "extras": []
     },
     {
-      "id": "metallica-of-wolf-and-man",
-      "name": "Metallica Of Wolf And Man",
+      "id": "michael-jackson-smooth-criminal",
+      "name": "Michael Jackson Smooth Criminal",
       "tags": [
-        "thrash metal",
-        "lobo"
+        "pop",
+        "rey del pop"
       ],
       "category": "musica",
       "categoryName": "Música",
       "colors": null,
       "defaultColor": null,
-      "modelo": "/catalogo/musica/metallica-of-wolf-and-man/modelo.webp",
-      "modelo400": "/catalogo/musica/metallica-of-wolf-and-man/modelo-400.webp",
-      "modelo600": "/catalogo/musica/metallica-of-wolf-and-man/modelo-600.webp",
-      "remera": "/catalogo/musica/metallica-of-wolf-and-man/remera.webp",
-      "remera400": "/catalogo/musica/metallica-of-wolf-and-man/remera-400.webp",
-      "remera600": "/catalogo/musica/metallica-of-wolf-and-man/remera-600.webp",
-      "ogImage": "/catalogo/musica/metallica-of-wolf-and-man/remera-og.jpg",
+      "modelo": "/catalogo/musica/michael-jackson-smooth-criminal/modelo.webp",
+      "modelo400": "/catalogo/musica/michael-jackson-smooth-criminal/modelo-400.webp",
+      "modelo600": "/catalogo/musica/michael-jackson-smooth-criminal/modelo-600.webp",
+      "remera": "/catalogo/musica/michael-jackson-smooth-criminal/remera.webp",
+      "remera400": "/catalogo/musica/michael-jackson-smooth-criminal/remera-400.webp",
+      "remera600": "/catalogo/musica/michael-jackson-smooth-criminal/remera-600.webp",
+      "ogImage": "/catalogo/musica/michael-jackson-smooth-criminal/remera-og.jpg",
       "extras": []
     },
     {
@@ -4394,23 +4501,23 @@
       "extras": []
     },
     {
-      "id": "michael-jackson",
-      "name": "Michael Jackson",
+      "id": "millencolin",
+      "name": "Millencolin",
       "tags": [
-        "pop",
-        "rey del pop"
+        "punk",
+        "skate punk"
       ],
       "category": "musica",
       "categoryName": "Música",
       "colors": null,
       "defaultColor": null,
-      "modelo": "/catalogo/musica/michael-jackson/modelo.webp",
-      "modelo400": "/catalogo/musica/michael-jackson/modelo-400.webp",
-      "modelo600": "/catalogo/musica/michael-jackson/modelo-600.webp",
-      "remera": "/catalogo/musica/michael-jackson/remera.webp",
-      "remera400": "/catalogo/musica/michael-jackson/remera-400.webp",
-      "remera600": "/catalogo/musica/michael-jackson/remera-600.webp",
-      "ogImage": "/catalogo/musica/michael-jackson/remera-og.jpg",
+      "modelo": "/catalogo/musica/millencolin/modelo.webp",
+      "modelo400": "/catalogo/musica/millencolin/modelo-400.webp",
+      "modelo600": "/catalogo/musica/millencolin/modelo-600.webp",
+      "remera": "/catalogo/musica/millencolin/remera.webp",
+      "remera400": "/catalogo/musica/millencolin/remera-400.webp",
+      "remera600": "/catalogo/musica/millencolin/remera-600.webp",
+      "ogImage": "/catalogo/musica/millencolin/remera-og.jpg",
       "extras": []
     },
     {
@@ -4435,23 +4542,23 @@
       "extras": []
     },
     {
-      "id": "michael-jackson-smooth-criminal",
-      "name": "Michael Jackson Smooth Criminal",
+      "id": "millencolin-life-on-a-plate",
+      "name": "Millencolin Life On A Plate",
       "tags": [
-        "pop",
-        "rey del pop"
+        "punk",
+        "skate punk"
       ],
       "category": "musica",
       "categoryName": "Música",
       "colors": null,
       "defaultColor": null,
-      "modelo": "/catalogo/musica/michael-jackson-smooth-criminal/modelo.webp",
-      "modelo400": "/catalogo/musica/michael-jackson-smooth-criminal/modelo-400.webp",
-      "modelo600": "/catalogo/musica/michael-jackson-smooth-criminal/modelo-600.webp",
-      "remera": "/catalogo/musica/michael-jackson-smooth-criminal/remera.webp",
-      "remera400": "/catalogo/musica/michael-jackson-smooth-criminal/remera-400.webp",
-      "remera600": "/catalogo/musica/michael-jackson-smooth-criminal/remera-600.webp",
-      "ogImage": "/catalogo/musica/michael-jackson-smooth-criminal/remera-og.jpg",
+      "modelo": "/catalogo/musica/millencolin-life-on-a-plate/modelo.webp",
+      "modelo400": "/catalogo/musica/millencolin-life-on-a-plate/modelo-400.webp",
+      "modelo600": "/catalogo/musica/millencolin-life-on-a-plate/modelo-600.webp",
+      "remera": "/catalogo/musica/millencolin-life-on-a-plate/remera.webp",
+      "remera400": "/catalogo/musica/millencolin-life-on-a-plate/remera-400.webp",
+      "remera600": "/catalogo/musica/millencolin-life-on-a-plate/remera-600.webp",
+      "ogImage": "/catalogo/musica/millencolin-life-on-a-plate/remera-og.jpg",
       "extras": []
     },
     {
@@ -4475,23 +4582,23 @@
       "extras": []
     },
     {
-      "id": "millencolin",
-      "name": "Millencolin",
+      "id": "nine-inch-nails",
+      "name": "Nine Inch Nails",
       "tags": [
-        "punk",
-        "skate punk"
+        "nin",
+        "metal industrial"
       ],
       "category": "musica",
       "categoryName": "Música",
       "colors": null,
       "defaultColor": null,
-      "modelo": "/catalogo/musica/millencolin/modelo.webp",
-      "modelo400": "/catalogo/musica/millencolin/modelo-400.webp",
-      "modelo600": "/catalogo/musica/millencolin/modelo-600.webp",
-      "remera": "/catalogo/musica/millencolin/remera.webp",
-      "remera400": "/catalogo/musica/millencolin/remera-400.webp",
-      "remera600": "/catalogo/musica/millencolin/remera-600.webp",
-      "ogImage": "/catalogo/musica/millencolin/remera-og.jpg",
+      "modelo": "/catalogo/musica/nine-inch-nails/modelo.webp",
+      "modelo400": "/catalogo/musica/nine-inch-nails/modelo-400.webp",
+      "modelo600": "/catalogo/musica/nine-inch-nails/modelo-600.webp",
+      "remera": "/catalogo/musica/nine-inch-nails/remera.webp",
+      "remera400": "/catalogo/musica/nine-inch-nails/remera-400.webp",
+      "remera600": "/catalogo/musica/nine-inch-nails/remera-600.webp",
+      "ogImage": "/catalogo/musica/nine-inch-nails/remera-og.jpg",
       "extras": []
     },
     {
@@ -4515,23 +4622,23 @@
       "extras": []
     },
     {
-      "id": "millencolin-life-on-a-plate",
-      "name": "Millencolin Life On A Plate",
+      "id": "nirvana",
+      "name": "Nirvana",
       "tags": [
-        "punk",
-        "skate punk"
+        "grunge",
+        "kurt cobain"
       ],
       "category": "musica",
       "categoryName": "Música",
       "colors": null,
       "defaultColor": null,
-      "modelo": "/catalogo/musica/millencolin-life-on-a-plate/modelo.webp",
-      "modelo400": "/catalogo/musica/millencolin-life-on-a-plate/modelo-400.webp",
-      "modelo600": "/catalogo/musica/millencolin-life-on-a-plate/modelo-600.webp",
-      "remera": "/catalogo/musica/millencolin-life-on-a-plate/remera.webp",
-      "remera400": "/catalogo/musica/millencolin-life-on-a-plate/remera-400.webp",
-      "remera600": "/catalogo/musica/millencolin-life-on-a-plate/remera-600.webp",
-      "ogImage": "/catalogo/musica/millencolin-life-on-a-plate/remera-og.jpg",
+      "modelo": "/catalogo/musica/nirvana/modelo.webp",
+      "modelo400": "/catalogo/musica/nirvana/modelo-400.webp",
+      "modelo600": "/catalogo/musica/nirvana/modelo-600.webp",
+      "remera": "/catalogo/musica/nirvana/remera.webp",
+      "remera400": "/catalogo/musica/nirvana/remera-400.webp",
+      "remera600": "/catalogo/musica/nirvana/remera-600.webp",
+      "ogImage": "/catalogo/musica/nirvana/remera-og.jpg",
       "extras": []
     },
     {
@@ -4569,23 +4676,23 @@
       "extras": []
     },
     {
-      "id": "nine-inch-nails",
-      "name": "Nine Inch Nails",
+      "id": "pantera",
+      "name": "Pantera",
       "tags": [
-        "nin",
-        "metal industrial"
+        "metal",
+        "groove metal"
       ],
       "category": "musica",
       "categoryName": "Música",
       "colors": null,
       "defaultColor": null,
-      "modelo": "/catalogo/musica/nine-inch-nails/modelo.webp",
-      "modelo400": "/catalogo/musica/nine-inch-nails/modelo-400.webp",
-      "modelo600": "/catalogo/musica/nine-inch-nails/modelo-600.webp",
-      "remera": "/catalogo/musica/nine-inch-nails/remera.webp",
-      "remera400": "/catalogo/musica/nine-inch-nails/remera-400.webp",
-      "remera600": "/catalogo/musica/nine-inch-nails/remera-600.webp",
-      "ogImage": "/catalogo/musica/nine-inch-nails/remera-og.jpg",
+      "modelo": "/catalogo/musica/pantera/modelo.webp",
+      "modelo400": "/catalogo/musica/pantera/modelo-400.webp",
+      "modelo600": "/catalogo/musica/pantera/modelo-600.webp",
+      "remera": "/catalogo/musica/pantera/remera.webp",
+      "remera400": "/catalogo/musica/pantera/remera-400.webp",
+      "remera600": "/catalogo/musica/pantera/remera-600.webp",
+      "ogImage": "/catalogo/musica/pantera/remera-og.jpg",
       "extras": []
     },
     {
@@ -4609,86 +4716,6 @@
       "extras": []
     },
     {
-      "id": "nirvana",
-      "name": "Nirvana",
-      "tags": [
-        "grunge",
-        "kurt cobain"
-      ],
-      "category": "musica",
-      "categoryName": "Música",
-      "colors": null,
-      "defaultColor": null,
-      "modelo": "/catalogo/musica/nirvana/modelo.webp",
-      "modelo400": "/catalogo/musica/nirvana/modelo-400.webp",
-      "modelo600": "/catalogo/musica/nirvana/modelo-600.webp",
-      "remera": "/catalogo/musica/nirvana/remera.webp",
-      "remera400": "/catalogo/musica/nirvana/remera-400.webp",
-      "remera600": "/catalogo/musica/nirvana/remera-600.webp",
-      "ogImage": "/catalogo/musica/nirvana/remera-og.jpg",
-      "extras": []
-    },
-    {
-      "id": "the-crow",
-      "name": "The Crow",
-      "tags": [
-        "el cuervo",
-        "brandon lee"
-      ],
-      "category": "cine-series",
-      "categoryName": "Cine y TV",
-      "colors": null,
-      "defaultColor": null,
-      "modelo": "/catalogo/cine-series/the-crow/modelo.webp",
-      "modelo400": "/catalogo/cine-series/the-crow/modelo-400.webp",
-      "modelo600": "/catalogo/cine-series/the-crow/modelo-600.webp",
-      "remera": "/catalogo/cine-series/the-crow/remera.webp",
-      "remera400": "/catalogo/cine-series/the-crow/remera-400.webp",
-      "remera600": "/catalogo/cine-series/the-crow/remera-600.webp",
-      "ogImage": "/catalogo/cine-series/the-crow/remera-og.jpg",
-      "extras": []
-    },
-    {
-      "id": "pantera",
-      "name": "Pantera",
-      "tags": [
-        "metal",
-        "groove metal"
-      ],
-      "category": "musica",
-      "categoryName": "Música",
-      "colors": null,
-      "defaultColor": null,
-      "modelo": "/catalogo/musica/pantera/modelo.webp",
-      "modelo400": "/catalogo/musica/pantera/modelo-400.webp",
-      "modelo600": "/catalogo/musica/pantera/modelo-600.webp",
-      "remera": "/catalogo/musica/pantera/remera.webp",
-      "remera400": "/catalogo/musica/pantera/remera-400.webp",
-      "remera600": "/catalogo/musica/pantera/remera-600.webp",
-      "ogImage": "/catalogo/musica/pantera/remera-og.jpg",
-      "extras": []
-    },
-    {
-      "id": "the-mask",
-      "name": "The Mask",
-      "tags": [
-        "la mascara",
-        "jim carrey"
-      ],
-      "category": "cine-series",
-      "categoryName": "Cine y TV",
-      "colors": null,
-      "defaultColor": null,
-      "modelo": "/catalogo/cine-series/the-mask/modelo.webp",
-      "modelo400": "/catalogo/cine-series/the-mask/modelo-400.webp",
-      "modelo600": "/catalogo/cine-series/the-mask/modelo-600.webp",
-      "remera": "/catalogo/cine-series/the-mask/remera.webp",
-      "remera400": "/catalogo/cine-series/the-mask/remera-400.webp",
-      "remera600": "/catalogo/cine-series/the-mask/remera-600.webp",
-      "ogImage": "/catalogo/cine-series/the-mask/remera-og.jpg",
-      "extras": []
-    },
-    {
       "id": "pearl-jam-do-the-evolution",
       "name": "Pearl Jam Do The Evolution",
       "tags": [
@@ -4709,23 +4736,23 @@
       "extras": []
     },
     {
-      "id": "the-warriors",
-      "name": "The Warriors",
+      "id": "the-crow",
+      "name": "The Crow",
       "tags": [
-        "los guerreros",
-        "pandillas"
+        "el cuervo",
+        "brandon lee"
       ],
       "category": "cine-series",
       "categoryName": "Cine y TV",
       "colors": null,
       "defaultColor": null,
-      "modelo": "/catalogo/cine-series/the-warriors/modelo.webp",
-      "modelo400": "/catalogo/cine-series/the-warriors/modelo-400.webp",
-      "modelo600": "/catalogo/cine-series/the-warriors/modelo-600.webp",
-      "remera": "/catalogo/cine-series/the-warriors/remera.webp",
-      "remera400": "/catalogo/cine-series/the-warriors/remera-400.webp",
-      "remera600": "/catalogo/cine-series/the-warriors/remera-600.webp",
-      "ogImage": "/catalogo/cine-series/the-warriors/remera-og.jpg",
+      "modelo": "/catalogo/cine-series/the-crow/modelo.webp",
+      "modelo400": "/catalogo/cine-series/the-crow/modelo-400.webp",
+      "modelo600": "/catalogo/cine-series/the-crow/modelo-600.webp",
+      "remera": "/catalogo/cine-series/the-crow/remera.webp",
+      "remera400": "/catalogo/cine-series/the-crow/remera-400.webp",
+      "remera600": "/catalogo/cine-series/the-crow/remera-600.webp",
+      "ogImage": "/catalogo/cine-series/the-crow/remera-og.jpg",
       "extras": []
     },
     {
@@ -4750,23 +4777,23 @@
       "extras": []
     },
     {
-      "id": "tomy-y-daly-los-simpsons",
-      "name": "Tomy Y Daly Los Simpsons",
+      "id": "the-mask",
+      "name": "The Mask",
       "tags": [
-        "itchy and scratchy",
-        "simpsons"
+        "la mascara",
+        "jim carrey"
       ],
       "category": "cine-series",
       "categoryName": "Cine y TV",
       "colors": null,
       "defaultColor": null,
-      "modelo": "/catalogo/cine-series/tomy-y-daly-los-simpsons/modelo.webp",
-      "modelo400": "/catalogo/cine-series/tomy-y-daly-los-simpsons/modelo-400.webp",
-      "modelo600": "/catalogo/cine-series/tomy-y-daly-los-simpsons/modelo-600.webp",
-      "remera": "/catalogo/cine-series/tomy-y-daly-los-simpsons/remera.webp",
-      "remera400": "/catalogo/cine-series/tomy-y-daly-los-simpsons/remera-400.webp",
-      "remera600": "/catalogo/cine-series/tomy-y-daly-los-simpsons/remera-600.webp",
-      "ogImage": "/catalogo/cine-series/tomy-y-daly-los-simpsons/remera-og.jpg",
+      "modelo": "/catalogo/cine-series/the-mask/modelo.webp",
+      "modelo400": "/catalogo/cine-series/the-mask/modelo-400.webp",
+      "modelo600": "/catalogo/cine-series/the-mask/modelo-600.webp",
+      "remera": "/catalogo/cine-series/the-mask/remera.webp",
+      "remera400": "/catalogo/cine-series/the-mask/remera-400.webp",
+      "remera600": "/catalogo/cine-series/the-mask/remera-600.webp",
+      "ogImage": "/catalogo/cine-series/the-mask/remera-og.jpg",
       "extras": []
     },
     {
@@ -4789,37 +4816,23 @@
       "extras": []
     },
     {
-      "id": "volver-al-futuro",
-      "name": "Volver Al Futuro",
+      "id": "the-warriors",
+      "name": "The Warriors",
       "tags": [
-        "back to the future",
-        "marty",
-        "delorean"
+        "los guerreros",
+        "pandillas"
       ],
       "category": "cine-series",
       "categoryName": "Cine y TV",
-      "colors": {
-        "blanco": {
-          "name": "Blanco",
-          "hex": "#f5f5f5",
-          "modelo": "/catalogo/cine-series/volver-al-futuro/blanco/modelo.webp",
-          "modelo400": "/catalogo/cine-series/volver-al-futuro/blanco/modelo-400.webp",
-          "modelo600": "/catalogo/cine-series/volver-al-futuro/blanco/modelo-600.webp",
-          "remera": "/catalogo/cine-series/volver-al-futuro/blanco/remera.webp",
-          "remera400": "/catalogo/cine-series/volver-al-futuro/blanco/remera-400.webp",
-          "remera600": "/catalogo/cine-series/volver-al-futuro/blanco/remera-600.webp",
-          "ogImage": "/catalogo/cine-series/volver-al-futuro/blanco/remera-og.jpg",
-          "extras": []
-        }
-      },
-      "defaultColor": "blanco",
-      "modelo": "/catalogo/cine-series/volver-al-futuro/blanco/modelo.webp",
-      "modelo400": "/catalogo/cine-series/volver-al-futuro/blanco/modelo-400.webp",
-      "modelo600": "/catalogo/cine-series/volver-al-futuro/blanco/modelo-600.webp",
-      "remera": "/catalogo/cine-series/volver-al-futuro/blanco/remera.webp",
-      "remera400": "/catalogo/cine-series/volver-al-futuro/blanco/remera-400.webp",
-      "remera600": "/catalogo/cine-series/volver-al-futuro/blanco/remera-600.webp",
-      "ogImage": "/catalogo/cine-series/volver-al-futuro/blanco/remera-og.jpg",
+      "colors": null,
+      "defaultColor": null,
+      "modelo": "/catalogo/cine-series/the-warriors/modelo.webp",
+      "modelo400": "/catalogo/cine-series/the-warriors/modelo-400.webp",
+      "modelo600": "/catalogo/cine-series/the-warriors/modelo-600.webp",
+      "remera": "/catalogo/cine-series/the-warriors/remera.webp",
+      "remera400": "/catalogo/cine-series/the-warriors/remera-400.webp",
+      "remera600": "/catalogo/cine-series/the-warriors/remera-600.webp",
+      "ogImage": "/catalogo/cine-series/the-warriors/remera-og.jpg",
       "extras": []
     },
     {
@@ -4856,6 +4869,26 @@
       "extras": []
     },
     {
+      "id": "tomy-y-daly-los-simpsons",
+      "name": "Tomy Y Daly Los Simpsons",
+      "tags": [
+        "itchy and scratchy",
+        "simpsons"
+      ],
+      "category": "cine-series",
+      "categoryName": "Cine y TV",
+      "colors": null,
+      "defaultColor": null,
+      "modelo": "/catalogo/cine-series/tomy-y-daly-los-simpsons/modelo.webp",
+      "modelo400": "/catalogo/cine-series/tomy-y-daly-los-simpsons/modelo-400.webp",
+      "modelo600": "/catalogo/cine-series/tomy-y-daly-los-simpsons/modelo-600.webp",
+      "remera": "/catalogo/cine-series/tomy-y-daly-los-simpsons/remera.webp",
+      "remera400": "/catalogo/cine-series/tomy-y-daly-los-simpsons/remera-400.webp",
+      "remera600": "/catalogo/cine-series/tomy-y-daly-los-simpsons/remera-600.webp",
+      "ogImage": "/catalogo/cine-series/tomy-y-daly-los-simpsons/remera-og.jpg",
+      "extras": []
+    },
+    {
       "id": "rage-against-the-machine",
       "name": "Rage Against The Machine",
       "tags": [
@@ -4873,6 +4906,40 @@
       "remera400": "/catalogo/musica/rage-against-the-machine/remera-400.webp",
       "remera600": "/catalogo/musica/rage-against-the-machine/remera-600.webp",
       "ogImage": "/catalogo/musica/rage-against-the-machine/remera-og.jpg",
+      "extras": []
+    },
+    {
+      "id": "volver-al-futuro",
+      "name": "Volver Al Futuro",
+      "tags": [
+        "back to the future",
+        "marty",
+        "delorean"
+      ],
+      "category": "cine-series",
+      "categoryName": "Cine y TV",
+      "colors": {
+        "blanco": {
+          "name": "Blanco",
+          "hex": "#f5f5f5",
+          "modelo": "/catalogo/cine-series/volver-al-futuro/blanco/modelo.webp",
+          "modelo400": "/catalogo/cine-series/volver-al-futuro/blanco/modelo-400.webp",
+          "modelo600": "/catalogo/cine-series/volver-al-futuro/blanco/modelo-600.webp",
+          "remera": "/catalogo/cine-series/volver-al-futuro/blanco/remera.webp",
+          "remera400": "/catalogo/cine-series/volver-al-futuro/blanco/remera-400.webp",
+          "remera600": "/catalogo/cine-series/volver-al-futuro/blanco/remera-600.webp",
+          "ogImage": "/catalogo/cine-series/volver-al-futuro/blanco/remera-og.jpg",
+          "extras": []
+        }
+      },
+      "defaultColor": "blanco",
+      "modelo": "/catalogo/cine-series/volver-al-futuro/blanco/modelo.webp",
+      "modelo400": "/catalogo/cine-series/volver-al-futuro/blanco/modelo-400.webp",
+      "modelo600": "/catalogo/cine-series/volver-al-futuro/blanco/modelo-600.webp",
+      "remera": "/catalogo/cine-series/volver-al-futuro/blanco/remera.webp",
+      "remera400": "/catalogo/cine-series/volver-al-futuro/blanco/remera-400.webp",
+      "remera600": "/catalogo/cine-series/volver-al-futuro/blanco/remera-600.webp",
+      "ogImage": "/catalogo/cine-series/volver-al-futuro/blanco/remera-og.jpg",
       "extras": []
     },
     {
